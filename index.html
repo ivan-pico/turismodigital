@@ -3,113 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Turismo Digital · [Eslogan]</title>
-<meta name="description" content="[Descripción breve de 150 caracteres sobre el servicio.]">
+<title>Turismo Digital · Propuestas de diseño</title>
+<meta name="robots" content="noindex">
 <style>
-:root{--c:#0e7c86;--c2:#0a5a62;--bg:#f7fafb;--t:#1b2a2e;--m:#5d7075}
+:root{--c:#0e7c86;--c2:#0a5a62;--m:#5d7075}
 *{box-sizing:border-box;margin:0}
-body{font:16px/1.6 system-ui,sans-serif;color:var(--t);background:#fff}
+body{font:16px/1.6 system-ui,sans-serif;color:#1b2a2e;background:#f7fafb;min-height:100vh;display:flex;flex-direction:column}
 .w{max-width:1040px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e3ecee;z-index:9}
-header .w{display:flex;justify-content:space-between;align-items:center;height:60px}
-.logo{font-weight:700;color:var(--c2);text-decoration:none;font-size:1.15rem}
-nav a{margin-left:20px;color:var(--t);text-decoration:none;font-size:.95rem}
-.btn{display:inline-block;background:var(--c);color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600}
+header{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:64px 0 72px;text-align:center}
+header h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin-bottom:12px}
+header p{max-width:600px;margin:0 auto;opacity:.92}
+main{flex:1;padding:0 0 64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:-36px}
+.card{background:#fff;border:1px solid #e3ecee;border-radius:12px;padding:28px;box-shadow:0 6px 20px rgba(10,90,98,.08);display:flex;flex-direction:column}
+.tag{font-size:.8rem;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.06em}
+.card h2{font-size:1.3rem;margin:4px 0 8px}
+.card p{color:var(--m);font-size:.95rem;flex:1}
+.btn{display:inline-block;margin-top:20px;background:var(--c);color:#fff;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;text-align:center}
 .btn:hover{background:var(--c2)}
-.hero{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:96px 0;text-align:center}
-.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:16px}
-.hero p{max-width:620px;margin:0 auto 28px;opacity:.92;font-size:1.1rem}
-.hero .btn{background:#fff;color:var(--c2)}
-section{padding:72px 0}
-section.alt{background:var(--bg)}
-h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
-.sub{text-align:center;color:var(--m);margin-bottom:40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
-.card{background:#fff;border:1px solid #e3ecee;border-radius:12px;padding:28px}
-.card .i{font-size:2rem;margin-bottom:10px}
-.card h3{margin-bottom:6px}
-.card p{color:var(--m);font-size:.95rem}
-.steps{counter-reset:s}
-.steps .card{position:relative;padding-top:44px}
-.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:24px;width:36px;height:36px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:700}
-.cta{text-align:center;background:var(--c2);color:#fff}
-.cta p{margin:8px 0 24px;opacity:.9}
-.cta .btn{background:#fff;color:var(--c2)}
-form{max-width:520px;margin:0 auto;display:grid;gap:12px}
-input,textarea{font:inherit;padding:12px;border:1px solid #cfdcdf;border-radius:8px;width:100%}
-button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}
-.props .card a{display:inline-block;margin-top:14px;color:var(--c);font-weight:600;text-decoration:none}
-.props .card a:hover{text-decoration:underline}
-.props .tag{font-size:.8rem;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.06em}
-footer{background:#10282c;color:#9bb0b4;padding:32px 0;font-size:.9rem;text-align:center}
-footer a{color:#cfe3e6}
+footer{text-align:center;color:var(--m);font-size:.85rem;padding:24px}
 </style>
 </head>
 <body>
 <header><div class="w">
-  <a class="logo" href="#">Turismo Digital</a>
-  <nav><a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#propuestas">Propuestas</a><a href="#contacto">Contacto</a></nav>
+  <h1>Turismo Digital</h1>
+  <p>Estamos preparando la web. Mientras tanto, estas son las tres propuestas de diseño: ábrelas y dinos cuál te convence.</p>
 </div></header>
-
-<main>
-<div class="hero"><div class="w">
-  <h1>[Titular principal: la propuesta de valor en una frase]</h1>
-  <p>[Subtítulo: a quién ayudas, qué problema resuelves y qué resultado obtienen.]</p>
-  <a class="btn" href="#contacto">[Llamada a la acción]</a>
-</div></div>
-
-<section id="servicios"><div class="w">
-  <h2>[Nuestros servicios]</h2>
-  <p class="sub">[Frase breve que introduce los servicios.]</p>
-  <div class="grid">
-    <div class="card"><div class="i">🧭</div><h3>[Servicio 1]</h3><p>[Descripción breve del servicio y su beneficio.]</p></div>
-    <div class="card"><div class="i">💻</div><h3>[Servicio 2]</h3><p>[Descripción breve del servicio y su beneficio.]</p></div>
-    <div class="card"><div class="i">📈</div><h3>[Servicio 3]</h3><p>[Descripción breve del servicio y su beneficio.]</p></div>
-  </div>
-</div></section>
-
-<section id="como" class="alt"><div class="w">
-  <h2>[Cómo funciona]</h2>
-  <p class="sub">[Tres pasos sencillos.]</p>
-  <div class="grid steps">
-    <div class="card"><h3>[Paso 1]</h3><p>[Descripción.]</p></div>
-    <div class="card"><h3>[Paso 2]</h3><p>[Descripción.]</p></div>
-    <div class="card"><h3>[Paso 3]</h3><p>[Descripción.]</p></div>
-  </div>
-</div></section>
-
-<section class="cta"><div class="w">
-  <h2>[Mensaje final de cierre]</h2>
-  <p>[Refuerzo de la propuesta de valor.]</p>
-  <a class="btn" href="#contacto">[Llamada a la acción]</a>
-</div></section>
-
-<section id="propuestas"><div class="w">
-  <h2>Propuestas de diseño</h2>
-  <p class="sub">Tres enfoques distintos para esta web. Ábrelos y dinos cuál te convence.</p>
-  <div class="grid props">
-    <div class="card"><span class="tag">Propuesta A</span><h3>Cercana y humana</h3><p>Tono cálido, centrado en cuidar a los huéspedes mientras nosotros cuidamos lo digital.</p><a href="propuestas/landing-A/">Ver propuesta A →</a></div>
-    <div class="card"><span class="tag">Propuesta B</span><h3>Tecnológica y moderna</h3><p>Tecnología a medida que devuelve tiempo, con un estilo visual más dinámico.</p><a href="propuestas/landing-B/">Ver propuesta B →</a></div>
-    <div class="card"><span class="tag">Propuesta C</span><h3>Consultoría sobria</h3><p>Menos tareas manuales y más control del negocio, con un enfoque profesional y claro.</p><a href="propuestas/landing-C/">Ver propuesta C →</a></div>
-  </div>
-</div></section>
-
-<section id="contacto"><div class="w">
-  <h2>Contacto</h2>
-  <p class="sub">[Texto invitando a escribir.]</p>
-  <!-- Sustituir action por el endpoint del servicio de formularios elegido -->
-  <form action="#" method="post">
-    <input name="nombre" placeholder="Nombre" required>
-    <input name="email" type="email" placeholder="Email" required>
-    <textarea name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
-    <button class="btn" type="submit">Enviar</button>
-  </form>
-</div></section>
-</main>
-
-<footer><div class="w">
-  © <span id="y"></span> Turismo Digital · <a href="#">[Aviso legal]</a> · <a href="#">[Privacidad]</a>
-</div></footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<main><div class="w"><div class="grid">
+  <article class="card"><span class="tag">Propuesta A</span><h2>Cercana y humana</h2><p>Tono cálido, centrado en cuidar a los huéspedes mientras nosotros cuidamos lo digital.</p><a class="btn" href="propuestas/landing-A/">Ver propuesta A</a></article>
+  <article class="card"><span class="tag">Propuesta B</span><h2>Tecnológica y moderna</h2><p>Tecnología a medida que devuelve tiempo, con un estilo visual más dinámico.</p><a class="btn" href="propuestas/landing-B/">Ver propuesta B</a></article>
+  <article class="card"><span class="tag">Propuesta C</span><h2>Consultoría sobria</h2><p>Menos tareas manuales y más control del negocio, con un enfoque profesional y claro.</p><a class="btn" href="propuestas/landing-C/">Ver propuesta C</a></article>
+</div></div></main>
+<footer>Página temporal · © Turismo Digital</footer>
 </body>
 </html>
