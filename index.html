@@ -38,6 +38,9 @@ h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
 form{max-width:520px;margin:0 auto;display:grid;gap:12px}
 input,textarea{font:inherit;padding:12px;border:1px solid #cfdcdf;border-radius:8px;width:100%}
 button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}
+.props .card a{display:inline-block;margin-top:14px;color:var(--c);font-weight:600;text-decoration:none}
+.props .card a:hover{text-decoration:underline}
+.props .tag{font-size:.8rem;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.06em}
 footer{background:#10282c;color:#9bb0b4;padding:32px 0;font-size:.9rem;text-align:center}
 footer a{color:#cfe3e6}
 </style>
@@ -45,7 +48,7 @@ footer a{color:#cfe3e6}
 <body>
 <header><div class="w">
   <a class="logo" href="#">Turismo Digital</a>
-  <nav><a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#contacto">Contacto</a></nav>
+  <nav><a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#propuestas">Propuestas</a><a href="#contacto">Contacto</a></nav>
 </div></header>
 
 <main>
@@ -79,6 +82,16 @@ footer a{color:#cfe3e6}
   <h2>[Mensaje final de cierre]</h2>
   <p>[Refuerzo de la propuesta de valor.]</p>
   <a class="btn" href="#contacto">[Llamada a la acción]</a>
+</div></section>
+
+<section id="propuestas"><div class="w">
+  <h2>Propuestas de diseño</h2>
+  <p class="sub">Tres enfoques distintos para esta web. Ábrelos y dinos cuál te convence.</p>
+  <div class="grid props">
+    <div class="card"><span class="tag">Propuesta A</span><h3>Cercana y humana</h3><p>Tono cálido, centrado en cuidar a los huéspedes mientras nosotros cuidamos lo digital.</p><a href="propuestas/landing-A/">Ver propuesta A →</a></div>
+    <div class="card"><span class="tag">Propuesta B</span><h3>Tecnológica y moderna</h3><p>Tecnología a medida que devuelve tiempo, con un estilo visual más dinámico.</p><a href="propuestas/landing-B/">Ver propuesta B →</a></div>
+    <div class="card"><span class="tag">Propuesta C</span><h3>Consultoría sobria</h3><p>Menos tareas manuales y más control del negocio, con un enfoque profesional y claro.</p><a href="propuestas/landing-C/">Ver propuesta C →</a></div>
+  </div>
 </div></section>
 
 <section id="contacto"><div class="w">
