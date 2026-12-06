@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turismo Digital · Tecnología a medida para empresas turísticas</title>
+<meta name="description" content="Webs, apps, automatización e IA aplicada para hoteles, casas rurales, agencias, guías, museos y destinos. Tecnología a medida que te devuelve tiempo.">
+<meta name="theme-color" content="#0a1224">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Turismo Digital · Tecnología a medida que te devuelve tiempo">
+<meta property="og:description" content="Webs, apps, automatización e IA aplicada para empresas turísticas.">
+<meta property="og:url" content="https://[dominio]/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1224'/%3E%3Cpath d='M6 20c4-6 8-6 10 0s6 6 10 0' stroke='%232dd4bf' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23ff7a59'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Turismo Digital",
+  "description": "Consultoría de servicios digitales para el sector turístico: webs, aplicaciones, automatización de procesos y formación en IA aplicada.",
+  "url": "https://[dominio]/",
+  "email": "[email]",
+  "telephone": "[teléfono]",
+  "areaServed": "ES",
+  "knowsAbout": ["Diseño web", "Aplicaciones web progresivas", "Automatización de procesos", "Inteligencia artificial aplicada", "Turismo"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Páginas web estáticas y dinámicas"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aplicaciones simples y complejas"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatización de procesos"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Formación en IA y herramientas digitales"}}
+    ]
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#0a1224;
+  --bg-2:#0e1830;
+  --surface:#111d38;
+  --surface-2:#16244a;
+  --line:rgba(148,178,230,.14);
+  --line-strong:rgba(148,178,230,.28);
+  --text:#e8eef9;
+  --muted:#a3b1cc;
+  --teal:#2dd4bf;
+  --teal-2:#5eead4;
+  --coral:#ff7a59;
+  --coral-2:#ff9b80;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 20px 60px -20px rgba(0,0,0,.6);
+  --font:"Inter","InterVariable",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font);color:var(--text);background:var(--bg);
+  line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(900px 500px at 85% -10%,rgba(45,212,191,.14),transparent 60%),
+    radial-gradient(700px 500px at -10% 30%,rgba(255,122,89,.09),transparent 60%);
+  background-repeat:no-repeat;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--teal-2)}
+a:hover{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--teal);color:#04221e;padding:.6rem 1rem;border-radius:8px;z-index:100;font-weight:600}
+.skip:focus{left:8px}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:750;letter-spacing:-.035em}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:650}
+p{margin:0 0 1em}
+.lead{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--muted);max-width:40rem}
+.grad{background:linear-gradient(90deg,var(--teal) 0%,var(--teal-2) 40%,var(--coral) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-2);margin-bottom:1rem}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor}
+section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
+.sec-head{max-width:46rem;margin-bottom:2.8rem}
+.sec-head p{color:var(--muted)}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.3rem;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font:inherit;font-weight:600;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn-primary{background:var(--teal);color:#032521;box-shadow:0 0 0 0 rgba(45,212,191,.0),0 10px 30px -10px rgba(45,212,191,.6)}
+.btn-primary:hover{color:#032521;transform:translateY(-1px);box-shadow:0 0 0 4px rgba(45,212,191,.18),0 14px 34px -10px rgba(45,212,191,.7)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line-strong)}
+.btn-ghost:hover{color:var(--text);background:rgba(255,255,255,.08)}
+.btn svg{width:18px;height:18px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);background:rgba(10,18,36,.72);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);text-decoration:none;font-weight:700;letter-spacing:-.02em}
+.brand:hover{color:var(--text)}
+.brand-mark{width:30px;height:30px}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:1.6rem}
+.nav ul a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.nav ul a:hover{color:var(--text)}
+.nav .btn{padding:.55rem 1rem;font-size:.92rem}
+@media (min-width:900px){.nav ul{display:flex}}
+
+/* Hero */
+.hero{padding-top:clamp(3rem,8vw,6rem)}
+.hero-grid{display:grid;gap:3rem;align-items:center}
+@media (min-width:960px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .8rem .35rem .4rem;border:1px solid var(--line-strong);border-radius:999px;background:rgba(255,255,255,.03);font-size:.85rem;color:var(--muted);margin-bottom:1.4rem}
+.pill b{background:rgba(255,122,89,.15);color:var(--coral-2);font-weight:600;padding:.1rem .55rem;border-radius:999px;font-size:.78rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin:2rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.92rem}
+.hero-points li{display:flex;align-items:center;gap:.45rem}
+.hero-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+
+/* Mock de producto */
+.mock{position:relative;border:1px solid var(--line-strong);border-radius:22px;background:linear-gradient(180deg,rgba(22,36,74,.9),rgba(14,24,48,.95));box-shadow:var(--shadow);padding:1rem;overflow:hidden}
+.mock::before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:linear-gradient(135deg,rgba(45,212,191,.6),transparent 40%,transparent 60%,rgba(255,122,89,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.mock-bar{display:flex;gap:6px;align-items:center;padding:.2rem .3rem .9rem}
+.mock-bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.14)}
+.mock-bar span{margin-left:auto;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.tile{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:.9rem}
+.tile small{display:block;color:var(--muted);font-size:.74rem;font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.tile strong{display:block;font-size:1.35rem;margin-top:.25rem;letter-spacing:-.02em}
+.tile.wide{grid-column:1/-1}
+.feed{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.45rem}
+.feed li{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--text);background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:.5rem .65rem}
+.feed .dot{width:8px;height:8px;border-radius:50%;flex:none}
+.feed .t{margin-left:auto;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.spark{height:46px;margin-top:.4rem}
+.mock-note{font-size:.75rem;color:var(--muted);text-align:center;margin:.8rem 0 0}
+.chip-ia{display:inline-flex;align-items:center;gap:.35rem;font-size:.72rem;font-family:var(--mono);color:var(--teal-2);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.3);padding:.15rem .5rem;border-radius:999px}
+
+/* Para quién */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem}
+.who-card{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:var(--radius-sm);padding:1.1rem;transition:border-color .25s,transform .25s,background .25s}
+.who-card:hover{border-color:var(--line-strong);background:rgba(255,255,255,.045);transform:translateY(-2px)}
+.who-card .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(45,212,191,.12);color:var(--teal-2);margin-bottom:.8rem}
+.who-card .ico svg{width:20px;height:20px}
+.who-card h3{font-size:1rem;margin-bottom:.3rem}
+.who-card p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* Bento servicios */
+.bento{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:760px){.bento{grid-template-columns:repeat(6,1fr)}
+  .b-web{grid-column:span 4}.b-auto{grid-column:span 2;grid-row:span 2}
+  .b-app{grid-column:span 2}.b-app2{grid-column:span 2}
+  .b-form{grid-column:span 6}}
+@media (min-width:1080px){
+  .b-web{grid-column:span 3}.b-app{grid-column:span 3}
+  .b-auto{grid-column:span 2;grid-row:span 2}
+  .b-app2{grid-column:span 4}.b-form{grid-column:span 4}}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,rgba(22,36,74,.55),rgba(17,29,56,.55));padding:1.6rem;overflow:hidden;isolation:isolate;transition:border-color .3s,transform .3s}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(400px circle at var(--mx,80%) var(--my,0%),rgba(45,212,191,.12),transparent 45%);opacity:0;transition:opacity .3s}
+.card:hover{border-color:var(--line-strong)}
+.card:hover::after{opacity:1}
+.card .tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:.5rem;margin-bottom:1rem}
+.card .tag span{color:var(--teal-2)}
+.card h3{font-size:1.35rem;margin-bottom:.5rem}
+.card > p{color:var(--muted)}
+.ticks{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.ticks li{display:flex;gap:.6rem;font-size:.95rem}
+.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:.2rem;border-radius:6px;background:rgba(45,212,191,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%235eead4' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ticks.coral li::before{background-color:rgba(255,122,89,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%23ff9b80' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.card.accent{background:linear-gradient(180deg,rgba(255,122,89,.10),rgba(17,29,56,.6) 55%)}
+.card.accent .tag span{color:var(--coral-2)}
+.cols-2{display:grid;gap:.3rem 1.5rem}
+@media (min-width:640px){.cols-2{grid-template-columns:1fr 1fr}}
+.badge{display:inline-block;font-size:.72rem;font-family:var(--mono);padding:.15rem .5rem;border-radius:6px;border:1px solid var(--line-strong);color:var(--muted);margin-left:.4rem;vertical-align:middle}
+
+/* Demos */
+.demos{display:grid;gap:1.2rem}
+@media (min-width:960px){.demos{grid-template-columns:1fr 1fr}}
+.demo{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);padding:1.6rem;box-shadow:var(--shadow)}
+.demo-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1.2rem}
+.demo-top h3{margin:0}
+.demo-top p{color:var(--muted);font-size:.92rem;margin:.3rem 0 0}
+.example{flex:none;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-2);border:1px dashed rgba(255,122,89,.55);padding:.2rem .5rem;border-radius:6px}
+.field{margin-bottom:1.1rem}
+.field > label,.field legend{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.45rem}
+fieldset{border:0;margin:0 0 1.1rem;padding:0}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;background:rgba(255,255,255,.03);border:1px solid var(--line);padding:.3rem;border-radius:12px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:block;text-align:center;padding:.55rem .4rem;border-radius:9px;cursor:pointer;font-size:.9rem;color:var(--muted);transition:background .2s,color .2s}
+.seg input:checked + label{background:var(--surface-2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.seg input:focus-visible + label{outline:2px solid var(--teal);outline-offset:2px}
+.seg small{display:block;font-family:var(--mono);font-size:.7rem;opacity:.8}
+input[type=number]{width:100%;background:rgba(255,255,255,.04);border:1px solid var(--line-strong);border-radius:10px;color:var(--text);padding:.65rem .8rem;font:inherit}
+input[type=range]{width:100%;accent-color:var(--teal);height:28px}
+.range-row{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+.range-row output{color:var(--text);font-weight:600;font-family:var(--mono)}
+.result{margin-top:.6rem;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:linear-gradient(135deg,rgba(45,212,191,.10),rgba(255,122,89,.06))}
+.result-row{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);padding:.2rem 0}
+.result-row b{color:var(--text);font-family:var(--mono);font-weight:500}
+.result-total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);margin-top:.5rem;padding-top:.7rem}
+.result-total span{font-size:.9rem;color:var(--muted)}
+.result-total strong{font-size:1.9rem;letter-spacing:-.03em}
+.tasks{display:grid;gap:.45rem;margin-bottom:1.1rem}
+.task{display:flex;align-items:center;gap:.7rem;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.02);cursor:pointer;font-size:.92rem;transition:border-color .2s,background .2s}
+.task:hover{border-color:var(--line-strong)}
+.task input{accent-color:var(--teal);width:18px;height:18px;flex:none}
+.task .h{margin-left:auto;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.bars{display:grid;gap:.8rem;margin-top:.4rem}
+.bar-label{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.bar-label b{color:var(--text);font-family:var(--mono);font-weight:500}
+.bar{height:12px;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.bar.before i{background:linear-gradient(90deg,#ff7a59,#ff9b80)}
+.bar.after i{background:linear-gradient(90deg,#14b8a6,#5eead4)}
+.saved{display:flex;align-items:baseline;gap:.6rem;margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.saved strong{font-size:2.2rem;letter-spacing:-.03em;color:var(--teal-2)}
+.saved span{color:var(--muted);font-size:.92rem}
+.fine{font-size:.8rem;color:var(--muted);margin:1rem 0 0}
+
+/* Proceso */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;counter-reset:s}
+@media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;background:rgba(255,255,255,.02)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-size:.8rem;color:var(--teal-2);display:inline-block;border:1px solid rgba(45,212,191,.35);border-radius:8px;padding:.15rem .5rem;margin-bottom:1rem}
+.step h3{font-size:1.05rem}
+.step p{font-size:.92rem;color:var(--muted);margin:0}
+@media (min-width:860px){
+  .step:not(:last-child)::after{content:"";position:absolute;top:2.05rem;right:-1rem;width:1rem;height:1px;background:linear-gradient(90deg,var(--teal),transparent)}
+}
+
+/* Ventajas */
+.adv{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.adv-item{padding:1.4rem;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
+.adv-item .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:1rem;background:rgba(255,122,89,.12);color:var(--coral-2)}
+.adv-item:nth-child(even) .ico{background:rgba(45,212,191,.12);color:var(--teal-2)}
+.adv-item .ico svg{width:22px;height:22px}
+.adv-item h3{font-size:1.05rem}
+.adv-item p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* FAQ */
+.faq{max-width:52rem;display:grid;gap:.6rem}
+.faq details{border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.02);transition:border-color .2s}
+.faq details[open]{border-color:var(--line-strong);background:rgba(255,255,255,.035)}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 1.2rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--teal-2);font-size:1.2rem;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted)}
+
+/* Contacto */
+.contact{border:1px solid var(--line-strong);border-radius:28px;padding:clamp(1.6rem,4vw,3rem);background:
+  radial-gradient(600px 300px at 100% 0%,rgba(255,122,89,.14),transparent 60%),
+  radial-gradient(600px 300px at 0% 100%,rgba(45,212,191,.14),transparent 60%),var(--bg-2);
+  display:grid;gap:2.5rem}
+@media (min-width:920px){.contact{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.contact-list{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.6rem;color:var(--muted)}
+.contact-list li{display:flex;gap:.6rem;align-items:center}
+.contact-list svg{width:18px;height:18px;color:var(--teal-2);flex:none}
+form .row{display:grid;gap:1rem}
+@media (min-width:600px){form .row.two{grid-template-columns:1fr 1fr}}
+form label{display:block;font-size:.88rem;color:var(--muted);margin-bottom:.35rem}
+form input:not([type=checkbox]),form select,form textarea{width:100%;background:rgba(10,18,36,.7);border:1px solid var(--line-strong);border-radius:10px;color:var(--text);padding:.75rem .85rem;font:inherit;transition:border-color .2s,box-shadow .2s}
+form textarea{min-height:120px;resize:vertical}
+form input:focus,form select,form textarea:focus{outline:none}
+form input:focus-visible,form select:focus-visible,form textarea:focus-visible{border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.25)}
+form select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23a3b1cc' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:14px;padding-right:2.2rem}
+.check{display:flex;gap:.6rem;align-items:flex-start;font-size:.86rem;color:var(--muted)}
+.check input{accent-color:var(--teal);width:18px;height:18px;margin-top:.2rem;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-msg{font-size:.9rem;color:var(--teal-2);min-height:1.4em;margin:.6rem 0 0}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:1.2rem}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--text)}
+
+/* Animaciones */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.float{animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Turismo Digital, inicio">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#16244a"/><rect x=".5" y=".5" width="31" height="31" rx="8.5" fill="none" stroke="rgba(148,178,230,.35)"/><path d="M6 20c4-6 8-6 10 0s6 6 10 0" stroke="#2dd4bf" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="22" cy="10" r="3" fill="#ff7a59"/></svg>
+      Turismo Digital
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#demos">Pruébalo</a></li>
+        <li><a href="#proceso">Cómo trabajamos</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="#contacto">Hablemos</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="pill"><b>Nuevo</b> Agentes de IA para atender a tus clientes</p>
+      <h1 id="hero-title">Tecnología a medida que <span class="grad">te devuelve tiempo</span>.</h1>
+      <p class="lead">Webs, apps, automatización e IA aplicada para empresas turísticas. Quitamos de tu día las tareas repetitivas para que lo dediques a tus huéspedes, tus grupos y tu destino.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contacto">Cuéntanos tu caso
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-ghost" href="#demos">Prueba una demo</a>
+      </div>
+      <ul class="hero-points">
+        <li>Sin cuotas de servidor en webs y apps simples</li>
+        <li>Funciona sin conexión</li>
+        <li>RGPD desde el diseño</li>
+      </ul>
+    </div>
+
+    <div class="reveal" aria-hidden="true">
+      <div class="mock float">
+        <div class="mock-bar"><i></i><i></i><i></i><span>panel · casa-rural.app</span></div>
+        <div class="mock-grid">
+          <div class="tile">
+            <small>Reservas hoy</small>
+            <strong>12</strong>
+            <svg class="spark" viewBox="0 0 120 46" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".45"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient></defs><path d="M0 38 L15 32 L30 34 L45 22 L60 26 L75 14 L90 18 L105 8 L120 10 L120 46 L0 46Z" fill="url(#g1)"/><path d="M0 38 L15 32 L30 34 L45 22 L60 26 L75 14 L90 18 L105 8 L120 10" fill="none" stroke="#5eead4" stroke-width="2"/></svg>
+          </div>
+          <div class="tile">
+            <small>Horas ahorradas</small>
+            <strong>−6 h<span style="font-size:.8rem;color:var(--muted)"> /sem</span></strong>
+            <svg class="spark" viewBox="0 0 120 46" preserveAspectRatio="none"><rect x="4" y="10" width="14" height="36" rx="3" fill="#ff7a59" opacity=".85"/><rect x="26" y="16" width="14" height="30" rx="3" fill="#ff7a59" opacity=".6"/><rect x="48" y="24" width="14" height="22" rx="3" fill="#2dd4bf" opacity=".6"/><rect x="70" y="30" width="14" height="16" rx="3" fill="#2dd4bf" opacity=".8"/><rect x="92" y="34" width="14" height="12" rx="3" fill="#5eead4"/></svg>
+          </div>
+          <div class="tile wide">
+            <small>Actividad automática</small>
+            <ul class="feed">
+              <li><span class="dot pulse" style="background:#2dd4bf"></span>Confirmación enviada a huésped · ES/EN<span class="t">09:12</span></li>
+              <li><span class="dot" style="background:#ff7a59"></span>Respuesta a reseña propuesta <span class="chip-ia">IA</span><span class="t">09:40</span></li>
+              <li><span class="dot" style="background:#5eead4"></span>Factura generada y archivada<span class="t">10:05</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="mock-note">Interfaz ilustrativa · datos de ejemplo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section id="para-quien" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Para quién</p>
+      <h2 id="who-title">Para negocios turísticos que ya funcionan y quieren ir más ligeros.</h2>
+      <p>Emprendedores consolidados y equipos que necesitan refuerzo en lo digital, sin montar un departamento técnico propio.</p>
+    </div>
+    <div class="who reveal">
+      <article class="who-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/><path d="M3 21h18"/></svg></div>
+        <h3>Hoteles</h3>
+        <p>Reservas directas, avisos automáticos y menos correo manual.</p>
+      </article>
+      <article class="who-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/><path d="M17 6V3"/></svg></div>
+        <h3>Casas rurales</h3>
+        <p>Precios por temporada y disponibilidad claros en tu web.</p>
+      </article>
+      <article class="who-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <h3>Agencias</h3>
+        <p>Presupuestos rápidos y herramientas conectadas entre sí.</p>
+      </article>
+      <article class="who-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Guías</h3>
+        <p>Tu agenda, tus rutas y tus clientes en una app que llevas encima.</p>
+      </article>
+      <article class="who-card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 12 4l9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg></div>
+        <h3>Museos y destinos</h3>
+        <p>Experiencias interactivas, gymkanas y guías multilingües.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" aria-labelledby="serv-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Servicios</p>
+      <h2 id="serv-title">Cuatro piezas que encajan entre sí.</h2>
+      <p>Empieza por una y suma las demás cuando las necesites. Todo pensado para tu operativa real, no para una plantilla genérica.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card b-web reveal">
+        <p class="tag"><span>01</span> Webs</p>
+        <h3>Una web que vende mientras duermes</h3>
+        <p>Estáticas o dinámicas, rápidas y sin almacenamiento en la nube: nada que mantener cada mes.</p>
+        <ul class="ticks">
+          <li>Tu negocio, tus servicios, fotos y contacto, claros a la primera</li>
+          <li>Calculadora de precios por temporada, filtros y calendario de disponibilidad</li>
+          <li>En varios idiomas para tus visitantes internacionales</li>
+          <li>Formularios de contacto o presupuesto que llegan a tu email, sin spam</li>
+          <li>Que te encuentren en Google y en Google Maps</li>
+        </ul>
+      </article>
+
+      <article class="card b-app reveal">
+        <p class="tag"><span>02</span> Apps simples <span class="badge">sin login</span></p>
+        <h3>Apps que se instalan sin tiendas</h3>
+        <p>Los datos se quedan en el dispositivo de quien la usa: más privacidad y cero cuotas.</p>
+        <ul class="ticks">
+          <li>Funcionan sin conexión a internet</li>
+          <li>Se instalan en el móvil como cualquier app</li>
+          <li>Calculadoras, presupuestadores, checklists y guías internas</li>
+          <li>Gymkanas y juegos por tu destino o tu museo</li>
+        </ul>
+      </article>
+
+      <article class="card accent b-auto reveal">
+        <p class="tag"><span>03</span> Automatización</p>
+        <h3>Recupera horas cada semana</h3>
+        <p>Primero entendemos cómo trabajas; después automatizamos lo que más tiempo te quita.</p>
+        <ul class="ticks coral">
+          <li>Observamos tus tareas diarias: quién hace qué y dónde se pierde tiempo</li>
+          <li>Detectamos tareas repetitivas, errores frecuentes y atascos</li>
+          <li>Te proponemos mejoras ordenadas por ahorro y coste</li>
+          <li>Emails de confirmación, avisos, facturas, reseñas e informes en piloto automático</li>
+          <li>Tus herramientas conectadas: se acabó copiar datos a mano</li>
+          <li>Medimos el antes y el después para que veas el ahorro real</li>
+          <li>Formamos a tu equipo en los nuevos procesos</li>
+        </ul>
+      </article>
+
+      <article class="card b-app2 reveal">
+        <p class="tag"><span>02</span> Apps complejas <span class="badge">login · nube · IA</span></p>
+        <h3>Tu negocio entero en un panel</h3>
+        <p>Para equipos con varios usuarios que necesitan trabajar juntos y en tiempo real.</p>
+        <ul class="ticks cols-2">
+          <li>Roles para administración, equipo y clientes</li>
+          <li>Reservas, clientes y estadísticas a la vista</li>
+          <li>Reservas y pagos online</li>
+          <li>Conectada a calendarios, email, facturación y tu programa de gestión</li>
+          <li>Agentes de IA que atienden, responden reseñas y traducen</li>
+          <li>Avisos y notificaciones automáticas</li>
+          <li>Privacidad y RGPD desde el diseño</li>
+        </ul>
+      </article>
+
+      <article class="card b-form reveal">
+        <p class="tag"><span>04</span> Formación <span class="badge">presencial o en vídeo</span></p>
+        <h3>Independencia digital para tu equipo</h3>
+        <p>Con tutor en persona o con vídeos para ver cuando os venga bien.</p>
+        <ul class="ticks cols-2">
+          <li>IA aplicada al día a día de tu negocio</li>
+          <li>Gestiona tu propia web o app sin depender de nadie</li>
+          <li>Sesiones de acompañamiento tras la entrega</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEMOS -->
+<section id="demos" aria-labelledby="demos-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Pruébalo</p>
+      <h2 id="demos-title">Mejor verlo funcionando.</h2>
+      <p>Dos miniherramientas como las que podemos integrar en tu web o en tu app. Juega con ellas: todo se calcula en tu navegador.</p>
+    </div>
+
+    <div class="demos">
+      <!-- Calculadora -->
+      <div class="demo reveal" role="group" aria-labelledby="calc-title">
+        <div class="demo-top">
+          <div>
+            <h3 id="calc-title">Calculadora de precio por temporada</h3>
+            <p>Así podrían ver tus clientes el precio de su estancia antes de escribirte.</p>
+          </div>
+          <span class="example">Ejemplo</span>
+        </div>
+
+        <div class="field">
+          <label for="base">Precio base por noche (€)</label>
+          <input id="base" type="number" min="20" max="2000" step="5" value="90" inputmode="numeric">
+        </div>
+
+        <fieldset>
+          <legend>Temporada</legend>
+          <div class="seg">
+            <input type="radio" name="season" id="s-baja" value="0.8"><label for="s-baja">Baja<small>−20 %</small></label>
+            <input type="radio" name="season" id="s-media" value="1" checked><label for="s-media">Media<small>base</small></label>
+            <input type="radio" name="season" id="s-alta" value="1.35"><label for="s-alta">Alta<small>+35 %</small></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <div class="range-row"><label for="nights">Noches</label><output id="nights-out" for="nights">3</output></div>
+          <input id="nights" type="range" min="1" max="14" value="3">
+        </div>
+
+        <div class="result" aria-live="polite">
+          <div class="result-row"><span>Precio por noche</span><b id="r-night">90 €</b></div>
+          <div class="result-row"><span>Subtotal</span><b id="r-sub">270 €</b></div>
+          <div class="result-row"><span>Descuento estancia larga (7+ noches, −10 %)</span><b id="r-disc">0 €</b></div>
+          <div class="result-total"><span>Total estimado</span><strong id="r-total">270 €</strong></div>
+        </div>
+        <p class="fine">Porcentajes y reglas de ejemplo. En tu web se configuran con tus precios, fechas y condiciones reales.</p>
+      </div>
+
+      <!-- Antes / después -->
+      <div class="demo reveal" role="group" aria-labelledby="auto-title">
+        <div class="demo-top">
+          <div>
+            <h3 id="auto-title">Antes y después de automatizar</h3>
+            <p>Marca las tareas que hoy haces a mano y mira cuánto tiempo podrías recuperar.</p>
+          </div>
+          <span class="example">Ejemplo</span>
+        </div>
+
+        <div class="tasks" id="tasks">
+          <label class="task"><input type="checkbox" data-h="3" data-r="0.9" checked> Emails de confirmación de reserva <span class="h">3 h</span></label>
+          <label class="task"><input type="checkbox" data-h="2" data-r="0.7" checked> Responder reseñas <span class="h">2 h</span></label>
+          <label class="task"><input type="checkbox" data-h="2.5" data-r="0.8"> Hacer y enviar facturas <span class="h">2,5 h</span></label>
+          <label class="task"><input type="checkbox" data-h="3" data-r="0.85"> Copiar datos entre programas <span class="h">3 h</span></label>
+          <label class="task"><input type="checkbox" data-h="1.5" data-r="0.75"> Informes semanales <span class="h">1,5 h</span></label>
+        </div>
+
+        <div class="bars" aria-live="polite">
+          <div>
+            <div class="bar-label"><span>Antes</span><b id="h-before">5 h/sem</b></div>
+            <div class="bar before"><i id="b-before" style="width:40%"></i></div>
+          </div>
+          <div>
+            <div class="bar-label"><span>Después</span><b id="h-after">0,9 h/sem</b></div>
+            <div class="bar after"><i id="b-after" style="width:8%"></i></div>
+          </div>
+        </div>
+        <div class="saved"><strong id="h-saved">4,1 h</strong><span>a la semana para lo que de verdad importa</span></div>
+        <p class="fine">Horas y porcentajes de ahorro ilustrativos, no son datos de clientes reales. En cada proyecto medimos tu antes y tu después.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso" aria-labelledby="proc-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2 id="proc-title">De la conversación al resultado, en cuatro pasos.</h2>
+      <p>Sin jerga y sin sorpresas: sabes en todo momento qué hacemos y por qué.</p>
+    </div>
+    <ol class="steps reveal">
+      <li class="step">
+        <h3>Escuchamos</h3>
+        <p>Una charla para entender tu negocio, tu equipo y qué te quita más tiempo.</p>
+      </li>
+      <li class="step">
+        <h3>Proponemos</h3>
+        <p>Mejoras priorizadas según el ahorro que aportan y lo que cuesta aplicarlas.</p>
+      </li>
+      <li class="step">
+        <h3>Construimos</h3>
+        <p>Entregas cortas que puedes probar desde el principio y ajustar sobre la marcha.</p>
+      </li>
+      <li class="step">
+        <h3>Te acompañamos</h3>
+        <p>Formación para tu equipo, medición del antes y el después y soporte tras la entrega.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section id="ventajas" aria-labelledby="adv-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Por qué nosotros</p>
+      <h2 id="adv-title">Tecnología que trabaja para ti, no al revés.</h2>
+    </div>
+    <div class="adv reveal">
+      <article class="adv-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M3 3l18 18"/></svg></div>
+        <h3>Sin cuotas de servidor</h3>
+        <p>Las webs y apps simples no necesitan servidor propio: pagas el proyecto, no un alquiler mensual.</p>
+      </article>
+      <article class="adv-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M2 9a15 15 0 0 1 20 0"/></svg></div>
+        <h3>Funciona sin conexión</h3>
+        <p>En plena ruta, en el sótano del museo o en una casa sin cobertura: la app sigue funcionando.</p>
+      </article>
+      <article class="adv-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M12 7v7m-3-3 3 3 3-3"/></svg></div>
+        <h3>Instalable sin tiendas</h3>
+        <p>Tus clientes la añaden al móvil desde el navegador, sin esperar aprobaciones de ninguna tienda.</p>
+      </article>
+      <article class="adv-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>RGPD desde el diseño</h3>
+        <p>Recogemos solo los datos necesarios y los protegemos desde la primera línea, no como un parche final.</p>
+      </article>
+      <article class="adv-item">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4"/><circle cx="9" cy="13" r="1.2" fill="currentColor"/><circle cx="15" cy="13" r="1.2" fill="currentColor"/><path d="M2 12v3M22 12v3"/></svg></div>
+        <h3>Agentes de IA</h3>
+        <p>Atienden consultas, proponen respuestas a reseñas y traducen textos. Tú revisas y decides.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2 id="faq-title">Lo que suelen preguntarnos.</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>¿Necesito saber de tecnología para trabajar con vosotros?</summary>
+        <p>No. Hablamos en el idioma de tu negocio: reservas, clientes, temporadas. Nosotros nos ocupamos de la parte técnica y te formamos para que puedas gestionar lo tuyo.</p>
+      </details>
+      <details>
+        <summary>¿Qué significa «sin cuotas de servidor»?</summary>
+        <p>Las webs y apps simples se publican como archivos estáticos y guardan los datos en el propio dispositivo. No hace falta un servidor con base de datos que pagar cada mes.</p>
+      </details>
+      <details>
+        <summary>¿La IA va a hablar con mis clientes sin control?</summary>
+        <p>No. Definimos contigo qué puede hacer cada agente, con qué tono y cuándo debe pasarte la conversación. Las respuestas sensibles las revisas tú antes de enviarlas.</p>
+      </details>
+      <details>
+        <summary>¿Podéis conectar lo nuevo con las herramientas que ya uso?</summary>
+        <p>Sí, siempre que sea posible. Conectamos calendarios, email, facturación y programas de gestión para que no tengas que copiar datos a mano.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta un proyecto?</summary>
+        <p>Depende del alcance. Tras la primera conversación te enviamos una propuesta cerrada, con las mejoras ordenadas por el ahorro que aportan y lo que cuesta aplicarlas.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <p class="eyebrow">Hablemos</p>
+        <h2 id="contact-title">¿Qué tarea te gustaría no volver a hacer a mano?</h2>
+        <p class="lead">Si alguno de estos servicios te interesa, hablamos y lo adaptamos a tu negocio.</p>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:[email]">[email]</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>[teléfono]</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Respondemos en un plazo de 1–2 días laborables</li>
+        </ul>
+      </div>
+
+      <form action="#" method="post" id="contact-form" novalidate>
+        <div class="row two">
+          <div>
+            <label for="f-name">Nombre</label>
+            <input id="f-name" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="row two" style="margin-top:1rem">
+          <div>
+            <label for="f-type">Tipo de negocio</label>
+            <select id="f-type" name="negocio">
+              <option value="">Selecciona…</option>
+              <option>Hotel</option>
+              <option>Casa rural</option>
+              <option>Agencia de viajes</option>
+              <option>Guía turístico</option>
+              <option>Museo o destino</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-service">Me interesa</label>
+            <select id="f-service" name="servicio">
+              <option value="">Selecciona…</option>
+              <option>Web</option>
+              <option>App simple</option>
+              <option>App compleja / IA</option>
+              <option>Automatización</option>
+              <option>Formación</option>
+              <option>Aún no lo sé</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:1rem">
+          <label for="f-msg">Cuéntanos tu caso</label>
+          <textarea id="f-msg" name="mensaje" placeholder="Por ejemplo: cada día respondo a mano los mismos emails de confirmación…" required></textarea>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="f-web">No rellenes este campo</label>
+          <input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="check" style="margin-top:1rem"><input type="checkbox" name="privacidad" required> He leído y acepto la <a href="#">política de privacidad</a>.</label>
+        <div style="margin-top:1.3rem">
+          <button class="btn btn-primary" type="submit">Enviar mensaje
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#16244a"/><path d="M6 20c4-6 8-6 10 0s6 6 10 0" stroke="#2dd4bf" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="22" cy="10" r="3" fill="#ff7a59"/></svg>
+      Turismo Digital
+    </a>
+    <nav aria-label="Pie de página">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#">Aviso legal</a>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+    </nav>
+    <p style="margin:0">© <span id="year">2026</span> Turismo Digital · [Nombre]</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var fmt = new Intl.NumberFormat("es-ES",{maximumFractionDigits:0});
+  var fmtH = new Intl.NumberFormat("es-ES",{maximumFractionDigits:1});
+  function $(id){ return document.getElementById(id); }
+
+  /* Calculadora de temporada */
+  var base = $("base"), nights = $("nights"), nightsOut = $("nights-out");
+  function calc(){
+    var b = Math.max(0, parseFloat(base.value) || 0);
+    var sel = document.querySelector('input[name="season"]:checked');
+    var f = sel ? parseFloat(sel.value) : 1;
+    var n = parseInt(nights.value, 10) || 1;
+    var night = Math.round(b * f);
+    var sub = night * n;
+    var disc = n >= 7 ? Math.round(sub * 0.10) : 0;
+    nightsOut.textContent = n;
+    $("r-night").textContent = fmt.format(night) + " €";
+    $("r-sub").textContent = fmt.format(sub) + " €";
+    $("r-disc").textContent = (disc ? "−" : "") + fmt.format(disc) + " €";
+    $("r-total").textContent = fmt.format(sub - disc) + " €";
+  }
+  [base, nights].forEach(function(el){ el.addEventListener("input", calc); });
+  document.querySelectorAll('input[name="season"]').forEach(function(el){ el.addEventListener("change", calc); });
+  calc();
+
+  /* Antes / después */
+  var boxes = document.querySelectorAll("#tasks input");
+  var MAX = 12; // escala de las barras (h/sem)
+  function auto(){
+    var before = 0, after = 0;
+    boxes.forEach(function(c){
+      if (!c.checked) return;
+      var h = parseFloat(c.dataset.h), r = parseFloat(c.dataset.r);
+      before += h; after += h * (1 - r);
+    });
+    $("h-before").textContent = fmtH.format(before) + " h/sem";
+    $("h-after").textContent = fmtH.format(after) + " h/sem";
+    $("h-saved").textContent = fmtH.format(before - after) + " h";
+    $("b-before").style.width = Math.min(100, before / MAX * 100) + "%";
+    $("b-after").style.width = Math.min(100, after / MAX * 100) + "%";
+  }
+  boxes.forEach(function(c){ c.addEventListener("change", auto); });
+  auto();
+
+  /* Brillo que sigue al cursor en tarjetas */
+  document.querySelectorAll(".card").forEach(function(card){
+    card.addEventListener("pointermove", function(e){
+      var r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      card.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  });
+
+  /* Aparición al hacer scroll */
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal");
+  if (reduce || !("IntersectionObserver" in window)) {
+    items.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -40px 0px"});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Formulario (sin backend: solo validación local) */
+  var form = $("contact-form"), msg = $("form-msg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (form.web.value) return;
+    if (!form.checkValidity()){
+      msg.style.color = "var(--coral-2)";
+      msg.textContent = "Revisa los campos obligatorios: nombre, email válido, mensaje y privacidad.";
+      var first = form.querySelector(":invalid"); if (first) first.focus();
+      return;
+    }
+    msg.style.color = "";
+    msg.textContent = "¡Gracias! Esta es una maqueta: el envío real se conectará más adelante.";
+    form.reset();
+  });
+
+  $("year").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
