@@ -14,7 +14,18 @@ header{background:linear-gradient(135deg,var(--c2),var(--c));color:#fff;padding:
 header h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin-bottom:12px}
 header p{max-width:600px;margin:0 auto;opacity:.92}
 main{flex:1;padding:0 0 64px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:-36px}
+.grid{display:grid;grid-template-columns:1fr;gap:24px;margin-top:-36px}
+@media(min-width:860px){.grid{grid-template-columns:repeat(3,1fr)}.ca{grid-column:1;grid-row:1}.cb{grid-column:2;grid-row:1}.cc{grid-column:3;grid-row:1}.evo{grid-column:2;grid-row:2}}
+.cb{position:relative}
+.cb::after{content:"";position:absolute;left:50%;bottom:-8px;width:14px;height:14px;border-radius:50%;background:var(--c);border:3px solid #f7fafb;transform:translateX(-50%)}
+.evo{margin-top:-24px;display:flex;flex-direction:column}
+.branch{position:relative;height:84px;display:flex;align-items:center;justify-content:center}
+.branch::before{content:"";position:absolute;left:50%;top:0;bottom:9px;width:2px;transform:translateX(-50%);background:linear-gradient(var(--c),#e8643f)}
+.branch::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:10px solid #e8643f}
+.branch span{position:relative;background:#fff;border:1px solid #e3ecee;border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:600;color:var(--c2);box-shadow:0 2px 8px rgba(10,90,98,.08);white-space:nowrap}
+.cd{border-top:3px solid #e8643f;background:linear-gradient(180deg,#fffaf3,#fff 60%)}
+.cd .tag{color:#b93a0b}
+.new{display:inline-block;margin-left:6px;background:#ffe9df;color:#b93a0b;border-radius:999px;padding:1px 8px;font-size:.7rem;letter-spacing:.04em}
 .card{background:#fff;border:1px solid #e3ecee;border-radius:12px;padding:28px;box-shadow:0 6px 20px rgba(10,90,98,.08);display:flex;flex-direction:column}
 .tag{font-size:.8rem;font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.06em}
 .card h2{font-size:1.3rem;margin:4px 0 8px}
@@ -27,12 +38,14 @@ footer{text-align:center;color:var(--m);font-size:.85rem;padding:24px}
 <body>
 <header><div class="w">
   <h1>Turismo Digital</h1>
-  <p>Estamos preparando la web. Mientras tanto, estas son las tres propuestas de diseño: ábrelas y dinos cuál te convence.</p>
+  <p>Estamos preparando la web. Mientras tanto, estas son las propuestas de diseño: ábrelas y dinos cuál te convence.</p>
 </div></header>
 <main><div class="w"><div class="grid">
-  <article class="card"><span class="tag">Propuesta A</span><h2>Cercana y humana</h2><p>Tono cálido, centrado en cuidar a los huéspedes mientras nosotros cuidamos lo digital.</p><a class="btn" href="propuestas/landing-A/">Ver propuesta A</a></article>
-  <article class="card"><span class="tag">Propuesta B</span><h2>Tecnológica y moderna</h2><p>Tecnología a medida que devuelve tiempo, con un estilo visual más dinámico.</p><a class="btn" href="propuestas/landing-B/">Ver propuesta B</a></article>
-  <article class="card"><span class="tag">Propuesta C</span><h2>Consultoría sobria</h2><p>Menos tareas manuales y más control del negocio, con un enfoque profesional y claro.</p><a class="btn" href="propuestas/landing-C/">Ver propuesta C</a></article>
+  <article class="card ca"><span class="tag">Propuesta A</span><h2>Cercana y humana</h2><p>Tono cálido, centrado en cuidar a los huéspedes mientras nosotros cuidamos lo digital.</p><a class="btn" href="propuestas/landing-A/">Ver propuesta A</a></article>
+  <article class="card cb"><span class="tag">Propuesta B</span><h2>Tecnológica y moderna</h2><p>Tecnología a medida que devuelve tiempo, con un estilo visual más dinámico.</p><a class="btn" href="propuestas/landing-B/">Ver propuesta B</a></article>
+  <div class="evo"><div class="branch"><span>evolución de B · tema claro</span></div>
+  <article class="card cd"><span class="tag">Propuesta D <span class="new">nueva</span></span><h2>Tecnológica y luminosa</h2><p>Evolución de la propuesta B con tema claro: misma estructura y mensaje, con fondos blancos y crema y los acentos turquesa y coral.</p><a class="btn" href="propuestas/landing-D/">Ver propuesta D</a></article></div>
+  <article class="card cc"><span class="tag">Propuesta C</span><h2>Consultoría sobria</h2><p>Menos tareas manuales y más control del negocio, con un enfoque profesional y claro.</p><a class="btn" href="propuestas/landing-C/">Ver propuesta C</a></article>
 </div></div></main>
 <footer>Página temporal · © Turismo Digital</footer>
 </body>
