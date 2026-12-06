@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turismo Digital · Tu equipo digital para el sector turístico</title>
+<meta name="description" content="Webs, aplicaciones, automatización de procesos y formación para hoteles, casas rurales, agencias, guías, museos y destinos. Trato cercano, trabajo ordenado y soluciones que son tuyas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FBF7F1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Turismo Digital · Tu equipo digital para el sector turístico">
+<meta property="og:description" content="Nos ocupamos de lo digital, con orden y sin tecnicismos, para que tú tengas tiempo para tus clientes.">
+<meta property="og:url" content="https://[dominio]/">
+<meta property="og:image" content="https://[dominio]/og-image.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://[dominio]/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F4C5C'/%3E%3Ccircle cx='20' cy='12' r='4' fill='%23E2856E'/%3E%3Cpath d='M6 22h20M9 26h14' stroke='%23FBF7F1' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Turismo Digital",
+  "description": "Servicios digitales para el sector turístico: páginas web, aplicaciones, automatización de procesos y formación.",
+  "url": "https://[dominio]/",
+  "email": "[email]",
+  "telephone": "[teléfono]",
+  "areaServed": "ES",
+  "knowsLanguage": "es",
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Hoteles, casas rurales, agencias de viajes, guías turísticos, museos y destinos"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Creación de páginas web"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Creación de aplicaciones"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatización de procesos"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Formación en IA y herramientas digitales"}}
+    ]
+  }
+}
+</script>
+<style>
+/* Propuesta E · fusión de A (cercanía, calidez) y D (claridad, orden, tema claro) */
+:root{
+  --crema:#FBF7F1;
+  --arena:#F3EBDF;
+  --arena-linea:#E6D9C6;
+  --blanco:#FFFFFF;
+  --tinta:#16283A;
+  --tinta-suave:#4A5866;
+  --azul:#0F4C5C;          /* azul petróleo corporativo */
+  --azul-hover:#0B3A47;
+  --azul-profundo:#10394A;
+  --turquesa:#1C6E74;
+  --turquesa-suave:#E3EEEC;
+  --coral:#E2856E;         /* solo decorativo */
+  --coral-texto:#A8472D;   /* texto cálido AA */
+  --coral-suave:#F6E4DA;
+  --coral-claro:#E9A58F;   /* sobre fondo oscuro */
+  --linea:rgba(22,40,58,.10);
+  --linea-fuerte:rgba(22,40,58,.18);
+  --radio:16px;
+  --radio-s:10px;
+  --sombra:0 24px 56px -30px rgba(22,40,58,.30);
+  --sombra-s:0 1px 2px rgba(22,40,58,.05),0 10px 26px -18px rgba(22,40,58,.22);
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font:400 1.0625rem/1.65 var(--sans);color:var(--tinta);background:var(--crema);
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(820px 480px at 92% -8%,rgba(28,110,116,.10),transparent 62%),
+    radial-gradient(700px 460px at -8% 22%,rgba(226,133,110,.11),transparent 62%);
+  background-repeat:no-repeat;
+}
+img,svg{display:block;max-width:100%}
+a{color:var(--azul);text-underline-offset:.18em}
+a:hover{color:var(--azul-hover)}
+:focus-visible{outline:3px solid var(--turquesa);outline-offset:3px;border-radius:6px}
+.oscuro :focus-visible{outline-color:var(--coral-claro)}
+.salto{position:absolute;left:-999px;top:8px;z-index:100;background:var(--azul);color:#fff;padding:.6rem 1rem;border-radius:8px;font-weight:600}
+.salto:focus{left:8px;color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.contenedor{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+
+h1,h2,h3,h4{margin:0 0 .55em;line-height:1.15;letter-spacing:-.02em;color:var(--tinta)}
+h1{font-size:clamp(2.3rem,1.5rem + 3.6vw,4rem);font-weight:700;letter-spacing:-.03em;line-height:1.06}
+h2{font-size:clamp(1.75rem,1.3rem + 2vw,2.6rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:650}
+p{margin:0 0 1em}
+/* Acento cálido: palabras clave en serif cursiva (herencia de A) */
+.acento{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--coral-texto);letter-spacing:-.01em}
+.entradilla{font-size:clamp(1.08rem,1rem + .4vw,1.25rem);color:var(--tinta-suave);max-width:40rem}
+.antetitulo{display:inline-flex;align-items:center;gap:.6rem;font:600 .78rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--turquesa);margin:0 0 1rem}
+.antetitulo::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--coral)}
+
+section{padding:clamp(4rem,8vw,6.5rem) 0;position:relative}
+.cabeza{display:grid;gap:1rem;margin-bottom:clamp(2.2rem,4vw,3.2rem)}
+.cabeza p{margin:0}
+@media (min-width:900px){.cabeza{grid-template-columns:1.1fr .9fr;align-items:end;gap:3.5rem}}
+.franja{background:linear-gradient(180deg,transparent,rgba(243,235,223,.75) 14%,rgba(243,235,223,.75) 86%,transparent)}
+
+/* Botones */
+.boton{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.4rem;border-radius:999px;border:1px solid transparent;font:600 1rem/1 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,transform .2s,box-shadow .2s}
+.boton svg{width:18px;height:18px}
+.boton--principal{background:var(--azul);color:#fff;box-shadow:0 10px 24px -14px rgba(15,76,92,.7)}
+.boton--principal:hover{background:var(--azul-hover);color:#fff;transform:translateY(-1px)}
+.boton--secundario{background:var(--blanco);color:var(--tinta);border-color:var(--linea-fuerte)}
+.boton--secundario:hover{background:var(--arena);color:var(--tinta)}
+
+/* Cabecera */
+.cabecera{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.88);backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid var(--linea)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.marca{display:inline-flex;align-items:center;gap:.6rem;color:var(--tinta);text-decoration:none;font-weight:700;letter-spacing:-.015em;font-size:1.08rem}
+.marca:hover{color:var(--tinta)}
+.marca svg{width:32px;height:32px;flex:none}
+.marca em{font-family:var(--serif);font-weight:400;color:var(--coral-texto)}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:1.6rem}
+.nav a{color:var(--tinta-suave);text-decoration:none;font-size:.95rem}
+.nav a:hover{color:var(--tinta);text-decoration:underline}
+.cabecera .boton{padding:.6rem 1.05rem;font-size:.92rem}
+@media (min-width:920px){.nav ul{display:flex}}
+
+/* Portada */
+.portada{padding-top:clamp(3rem,7vw,5.5rem)}
+.portada__rejilla{display:grid;gap:3rem;align-items:center}
+@media (min-width:960px){.portada__rejilla{grid-template-columns:1.08fr .92fr;gap:4rem}}
+.portada .entradilla{margin-bottom:2rem}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem}
+.puntos{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;list-style:none;margin:2rem 0 0;padding:0;font-size:.93rem;color:var(--tinta-suave)}
+.puntos li{display:flex;align-items:center;gap:.45rem}
+.puntos svg{width:16px;height:16px;color:var(--turquesa);flex:none}
+
+/* Composición geométrica (sustituye a la ilustración de A) */
+.composicion{position:relative;max-width:480px;margin-inline:auto;width:100%}
+.composicion > svg{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(22,40,58,.14))}
+.ficha{position:absolute;display:flex;align-items:center;gap:.65rem;background:rgba(255,255,255,.94);border:1px solid var(--linea);border-radius:14px;padding:.7rem .9rem;box-shadow:var(--sombra-s);font-size:.88rem;line-height:1.3;max-width:15rem}
+.ficha b{display:block;font-weight:650;color:var(--tinta)}
+.ficha span{color:var(--tinta-suave);font-size:.8rem}
+.ficha i{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--turquesa-suave);color:var(--azul)}
+.ficha i.calida{background:var(--coral-suave);color:var(--coral-texto)}
+.ficha svg{width:18px;height:18px}
+.ficha--1{left:-4%;top:14%}
+.ficha--2{right:-4%;top:46%}
+.ficha--3{left:6%;bottom:6%}
+@media (max-width:520px){.ficha{font-size:.8rem;padding:.55rem .7rem}.ficha i{width:28px;height:28px}.ficha--1{left:0}.ficha--2{right:0}.ficha--3{left:2%}}
+
+/* Manifiesto */
+.manifiesto{background:var(--arena);border-block:1px solid var(--arena-linea)}
+.manifiesto__rejilla{display:grid;gap:2rem}
+@media (min-width:900px){.manifiesto__rejilla{grid-template-columns:.9fr 1.1fr;gap:4.5rem;align-items:start}}
+.manifiesto__texto p{color:var(--tinta-suave)}
+.manifiesto blockquote{margin:1.5rem 0 0;padding:1.25rem 1.4rem;border-left:3px solid var(--coral);background:var(--blanco);border-radius:0 var(--radio-s) var(--radio-s) 0;font:italic 400 clamp(1.2rem,1.05rem + .6vw,1.45rem)/1.45 var(--serif);color:var(--azul)}
+.manifiesto blockquote p{margin:0}
+
+/* Para quién */
+.quien{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.tarjeta-q{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);padding:1.3rem 1.25rem;box-shadow:var(--sombra-s);transition:border-color .25s,transform .25s}
+.tarjeta-q:hover{border-color:rgba(28,110,116,.35);transform:translateY(-2px)}
+.tarjeta-q h3{font-size:1.05rem;margin-bottom:.35rem}
+.tarjeta-q p{margin:0;font-size:.92rem;color:var(--tinta-suave)}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--turquesa-suave);color:var(--azul);margin-bottom:.9rem}
+.ico svg{width:22px;height:22px}
+.ico.calido{background:var(--coral-suave);color:var(--coral-texto)}
+
+/* Servicios */
+.servicio{display:grid;gap:1.6rem;background:var(--blanco);border:1px solid var(--linea);border-radius:20px;padding:clamp(1.5rem,3vw,2.4rem);box-shadow:var(--sombra-s);margin-bottom:1.1rem}
+@media (min-width:900px){.servicio{grid-template-columns:15rem 1fr;gap:3rem}}
+.servicio__lado{display:flex;flex-direction:column;gap:1rem}
+.servicio__num{font:600 .8rem/1 var(--sans);letter-spacing:.14em;color:var(--turquesa)}
+.servicio__ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(140deg,var(--coral-suave),var(--turquesa-suave));color:var(--azul)}
+.servicio__ico svg{width:30px;height:30px}
+.servicio h3{font-size:clamp(1.35rem,1.15rem + .8vw,1.75rem);font-weight:700;margin-bottom:.5rem}
+.servicio .entradilla{font-size:1.05rem;margin-bottom:1.3rem}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+@media (min-width:700px){.lista--dos{grid-template-columns:1fr 1fr;gap:.9rem 2rem}}
+.lista li{display:grid;grid-template-columns:20px 1fr;gap:.7rem;align-items:start;font-size:.97rem}
+.lista li::before{content:"";width:20px;height:20px;margin-top:.15rem;border-radius:6px;background:var(--turquesa-suave) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%230F4C5C' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.lista strong{font-weight:650;color:var(--tinta)}
+.lista span{color:var(--tinta-suave)}
+.sub{display:grid;gap:1rem}
+@media (min-width:860px){.sub{grid-template-columns:1fr 1fr}}
+.sub__caja{border:1px solid var(--linea);border-radius:var(--radio);padding:1.4rem;background:var(--crema)}
+.sub__caja--nube{background:linear-gradient(180deg,var(--turquesa-suave),var(--blanco) 70%);border-color:rgba(28,110,116,.22)}
+.sub__caja h4{font-size:1.15rem;margin-bottom:.2rem}
+.etiqueta{display:inline-block;font:600 .72rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--coral-texto);background:var(--coral-suave);padding:.3rem .6rem;border-radius:999px;margin-bottom:.8rem}
+.sub__caja--nube .etiqueta{color:var(--azul);background:#fff;border:1px solid rgba(28,110,116,.25)}
+.sub__nota{font-size:.88rem;color:var(--tinta-suave);margin-bottom:1rem}
+
+/* Cita */
+.cita{background:var(--azul-profundo);color:#F6E4DA;overflow:hidden}
+.cita figure{margin:0;max-width:50rem;position:relative;z-index:1}
+.cita blockquote{margin:0;font:italic 400 clamp(1.55rem,1.15rem + 1.9vw,2.6rem)/1.3 var(--serif);color:#fff}
+.cita blockquote p{margin:0}
+.cita figcaption{margin-top:1.4rem;font:600 .78rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--coral-claro)}
+.cita__formas{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(420px,70vw);opacity:.9;pointer-events:none}
+
+/* Proceso */
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:1rem;counter-reset:p}
+@media (min-width:700px){.pasos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.paso{counter-increment:p;position:relative;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);padding:1.4rem 1.4rem 1.3rem;box-shadow:var(--sombra-s)}
+.paso::before{content:counter(p,decimal-leading-zero);display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;margin-bottom:.9rem;font:600 .85rem/1 var(--sans);color:var(--azul);background:var(--turquesa-suave);border:1px solid rgba(28,110,116,.3)}
+.paso:nth-child(odd)::before{color:var(--coral-texto);background:var(--coral-suave);border-color:rgba(168,71,45,.25)}
+.paso h3{font-size:1.08rem;margin-bottom:.35rem}
+.paso p{margin:0;font-size:.94rem;color:var(--tinta-suave)}
+.paso small{display:block;margin-top:.8rem;font:600 .72rem/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--turquesa)}
+
+/* Ventajas */
+.ventajas{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+.ventaja{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);padding:1.5rem;box-shadow:var(--sombra-s)}
+.ventaja h3{font-size:1.08rem}
+.ventaja p{margin:0;font-size:.94rem;color:var(--tinta-suave)}
+.ventaja .matiz{display:block;margin-top:.8rem;font:italic .95rem/1.4 var(--serif);color:var(--coral-texto)}
+
+/* FAQ */
+.faq__rejilla{display:grid;gap:2rem}
+@media (min-width:900px){.faq__rejilla{grid-template-columns:.8fr 1.2fr;gap:4rem}}
+.faq{display:grid;gap:.6rem}
+.faq details{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio-s);transition:border-color .2s,box-shadow .2s}
+.faq details[open]{border-color:rgba(28,110,116,.35);box-shadow:var(--sombra-s)}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 1.2rem;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:1.35rem;line-height:1;color:var(--coral-texto);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 1.2rem 1.1rem;color:var(--tinta-suave)}
+
+/* Contacto */
+.contacto{display:grid;gap:2.5rem;border:1px solid var(--linea);border-radius:28px;padding:clamp(1.6rem,4vw,3rem);box-shadow:var(--sombra);background:
+  radial-gradient(560px 300px at 100% 0%,rgba(226,133,110,.16),transparent 62%),
+  radial-gradient(560px 300px at 0% 100%,rgba(28,110,116,.12),transparent 62%),var(--blanco)}
+@media (min-width:920px){.contacto{grid-template-columns:.9fr 1.1fr;align-items:start;gap:3.5rem}}
+.datos{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.7rem;color:var(--tinta-suave)}
+.datos li{display:flex;align-items:center;gap:.7rem}
+.datos svg{width:20px;height:20px;color:var(--turquesa);flex:none}
+.formulario{display:grid;gap:1.1rem}
+.campos-dos{display:grid;gap:1.1rem}
+@media (min-width:600px){.campos-dos{grid-template-columns:1fr 1fr}}
+.campo{display:grid;gap:.35rem}
+.campo label,.campo legend{font-size:.92rem;font-weight:600;color:var(--tinta)}
+.opcional{font-weight:400;color:var(--tinta-suave)}
+.campo input,.campo select,.campo textarea{width:100%;font:inherit;color:var(--tinta);background:#fff;border:1px solid var(--linea-fuerte);border-radius:10px;padding:.75rem .85rem;transition:border-color .2s,box-shadow .2s}
+.campo textarea{min-height:120px;resize:vertical}
+.campo textarea::placeholder{color:#66727F}
+.campo input:focus-visible,.campo select:focus-visible,.campo textarea:focus-visible{outline:none;border-color:var(--turquesa);box-shadow:0 0 0 3px rgba(28,110,116,.25)}
+fieldset.campo{border:0;margin:0;padding:0}
+.casillas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.35rem}
+.casilla{display:flex;gap:.55rem;align-items:flex-start;font-size:.93rem;font-weight:400!important}
+.casilla input{width:18px;height:18px;margin-top:.2rem;accent-color:var(--azul);flex:none}
+.legal{font-size:.86rem;color:var(--tinta-suave)}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.formulario .boton{justify-self:start}
+.estado{margin:0;font-size:.92rem;color:var(--azul);min-height:1.4em}
+
+/* Pie */
+.pie{background:var(--arena);border-top:1px solid var(--arena-linea);padding:3rem 0 2rem;color:var(--tinta-suave);font-size:.93rem}
+.pie__rejilla{display:grid;gap:2rem;padding-bottom:2rem;border-bottom:1px solid var(--arena-linea)}
+@media (min-width:760px){.pie__rejilla{grid-template-columns:2fr 1fr 1fr 1fr}}
+.pie h2{font:600 .75rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--turquesa);margin-bottom:.9rem}
+.pie ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.pie a{color:var(--tinta-suave);text-decoration:none}
+.pie a:hover{color:var(--tinta);text-decoration:underline}
+.pie__lema{margin:1rem 0 0;max-width:22rem;font:italic 1.02rem/1.5 var(--serif);color:var(--tinta-suave)}
+.pie__legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.4rem;font-size:.85rem}
+
+/* Movimiento */
+.aparece{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.aparece.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:no-preference){
+  .flota{animation:flota 7s ease-in-out infinite}
+  .flota--b{animation-delay:-3.5s}
+  @keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .aparece{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Turismo Digital, inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0F4C5C"/><circle cx="20" cy="12" r="4" fill="#E2856E"/><path d="M6 21h20M9 25h14" stroke="#FBF7F1" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Turismo <em>Digital</em></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#para-quien">Para quién</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="#ventajas">Ventajas</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <a class="boton boton--principal" href="#contacto">Hablemos</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- PORTADA -->
+<section class="portada" id="inicio" aria-labelledby="titulo-portada">
+  <div class="contenedor portada__rejilla">
+    <div class="aparece">
+      <p class="antetitulo">Tu equipo digital en el sector turístico</p>
+      <h1 id="titulo-portada">Nos ocupamos de lo digital para que tú puedas <span class="acento">cuidar a tus clientes</span>.</h1>
+      <p class="entradilla">Webs, aplicaciones, automatizaciones y formación para hoteles, casas rurales, agencias, guías, museos y destinos. Trabajamos contigo paso a paso, con un plan claro, sin tecnicismos y con soluciones que son tuyas.</p>
+      <div class="acciones">
+        <a class="boton boton--principal" href="#contacto">Cuéntanos tu proyecto
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="boton boton--secundario" href="#servicios">Ver qué hacemos</a>
+      </div>
+      <ul class="puntos">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Primera conversación sin compromiso</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sin cuotas de servidor en webs y apps simples</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>RGPD desde el diseño</li>
+      </ul>
+    </div>
+
+    <div class="composicion aparece" aria-hidden="true">
+      <svg viewBox="0 0 480 520">
+        <defs>
+          <linearGradient id="e-fondo" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#FFFFFF"/>
+            <stop offset="1" stop-color="#F3EBDF"/>
+          </linearGradient>
+          <linearGradient id="e-arco" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F6E4DA"/>
+            <stop offset=".62" stop-color="#F1D3C4"/>
+            <stop offset="1" stop-color="#E3EEEC"/>
+          </linearGradient>
+          <linearGradient id="e-base" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1C6E74"/>
+            <stop offset="1" stop-color="#0F4C5C"/>
+          </linearGradient>
+          <clipPath id="e-recorte"><path d="M90 470V230a150 150 0 0 1 300 0v240z"/></clipPath>
+          <pattern id="e-puntos" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#0F4C5C" opacity=".16"/></pattern>
+        </defs>
+        <rect x="10" y="10" width="460" height="500" rx="32" fill="url(#e-fondo)" stroke="#E6D9C6"/>
+        <rect x="30" y="30" width="130" height="130" fill="url(#e-puntos)"/>
+        <rect x="320" y="370" width="130" height="120" fill="url(#e-puntos)"/>
+        <circle cx="240" cy="230" r="190" fill="none" stroke="#0F4C5C" stroke-opacity=".08"/>
+        <circle cx="240" cy="230" r="220" fill="none" stroke="#E2856E" stroke-opacity=".18" stroke-dasharray="3 7"/>
+        <g clip-path="url(#e-recorte)">
+          <rect x="90" y="80" width="300" height="390" fill="url(#e-arco)"/>
+          <circle cx="282" cy="222" r="46" fill="#E2856E"/>
+          <rect x="90" y="318" width="300" height="152" fill="url(#e-base)"/>
+          <g stroke="#FBF7F1" stroke-linecap="round" stroke-opacity=".55">
+            <path d="M120 346h70M220 346h120M150 372h110M290 372h70M110 398h60M200 398h150" stroke-width="2"/>
+          </g>
+          <path d="M236 318h92" stroke="#E9A58F" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <path d="M90 470V230a150 150 0 0 1 300 0v240" fill="none" stroke="#16283A" stroke-opacity=".7" stroke-width="1.5"/>
+        <path d="M70 470h340" stroke="#16283A" stroke-opacity=".7" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <div class="ficha ficha--1 flota"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><div><b>Confirmación enviada</b><span>Automática, en el idioma del cliente</span></div></div>
+      <div class="ficha ficha--2 flota flota--b"><i class="calida"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="m9 15 2 2 4-4"/></svg></i><div><b>Disponibilidad al día</b><span>En tu web, sin llamadas</span></div></div>
+      <div class="ficha ficha--3 flota"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>Más tiempo para ti</b><span>Menos tareas repetitivas</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFIESTO -->
+<section class="manifiesto" aria-labelledby="titulo-manifiesto">
+  <div class="contenedor manifiesto__rejilla">
+    <div class="aparece">
+      <p class="antetitulo">Nuestra forma de trabajar</p>
+      <h2 id="titulo-manifiesto">La tecnología es el medio. <span class="acento">Tu tiempo</span>, el objetivo.</h2>
+    </div>
+    <div class="manifiesto__texto aparece">
+      <p>Sabemos cómo es tu día: reservas que entran a cualquier hora, correos que se repiten, clientes que preguntan lo mismo y una web que no siempre cuenta lo bien que lo haces. Lo digital debería quitarte trabajo, no darte más.</p>
+      <p>Por eso no vendemos paquetes cerrados. Primero entendemos cómo funciona tu negocio y después te proponemos, con un plan claro, solo lo que te aporta. Y te enseñamos a manejarlo para que no dependas de nadie, tampoco de nosotros.</p>
+      <blockquote><p>«Si alguno de estos servicios te interesa, hablamos y lo adaptamos a tu negocio.»</p></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section id="para-quien" aria-labelledby="titulo-quien">
+  <div class="contenedor">
+    <div class="cabeza aparece">
+      <div>
+        <p class="antetitulo">Para quién trabajamos</p>
+        <h2 id="titulo-quien">Negocios turísticos con oficio que quieren dar el <span class="acento">siguiente paso</span>.</h2>
+      </div>
+      <p class="entradilla">Emprendedores consolidados y empresas del sector que buscan refuerzo en lo digital, o alguien de confianza que les acompañe en su transformación digital.</p>
+    </div>
+    <div class="quien aparece">
+      <article class="tarjeta-q">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/><path d="M2 21h20M10 21v-3h4v3"/></svg></div>
+        <h3>Hoteles</h3>
+        <p>Más reservas directas, menos comisiones y un equipo que deja de copiar datos de un programa a otro.</p>
+      </article>
+      <article class="tarjeta-q">
+        <div class="ico calido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/><path d="M17 6V3"/></svg></div>
+        <h3>Casas rurales</h3>
+        <p>Una web que enamora antes de llegar, con disponibilidad y precios por temporada siempre al día.</p>
+      </article>
+      <article class="tarjeta-q">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <h3>Agencias de viajes</h3>
+        <p>Presupuestos en minutos, confirmaciones automáticas y clientes informados en cada etapa del viaje.</p>
+      </article>
+      <article class="tarjeta-q">
+        <div class="ico calido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Guías y actividades</h3>
+        <p>Reservas y pagos online, avisos a los participantes y una presencia en Google que te trae clientes.</p>
+      </article>
+      <article class="tarjeta-q">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 12 4l9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg></div>
+        <h3>Museos y destinos</h3>
+        <p>Guías interactivas, gymkanas y experiencias en el móvil del visitante, incluso sin cobertura.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="franja" id="servicios" aria-labelledby="titulo-servicios">
+  <div class="contenedor">
+    <div class="cabeza aparece">
+      <div>
+        <p class="antetitulo">Qué hacemos</p>
+        <h2 id="titulo-servicios">Cuatro maneras de <span class="acento">ayudarte</span>.</h2>
+      </div>
+      <p class="entradilla">Puedes empezar por una y sumar las demás cuando tenga sentido. Todo se adapta a tu tamaño, tu ritmo y tu forma de trabajar.</p>
+    </div>
+
+    <article class="servicio aparece" aria-labelledby="srv-web">
+      <div class="servicio__lado">
+        <span class="servicio__num">01 · WEBS</span>
+        <div class="servicio__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M2.5 8h19M8 21h8M12 17v4"/></svg></div>
+      </div>
+      <div>
+        <h3 id="srv-web">Páginas web que trabajan por ti</h3>
+        <p class="entradilla">Estáticas o dinámicas, rápidas y sin almacenamiento en la nube: una web que no te ata a cuotas mensuales de servidor.</p>
+        <ul class="lista lista--dos">
+          <li><div><strong>Tu negocio, bien contado.</strong> <span>Presentación, servicios, fotos y contacto, con el tono de tu casa.</span></div></li>
+          <li><div><strong>Que el cliente se resuelva solo.</strong> <span>Calculadora de precios por temporada, filtros y calendario de disponibilidad.</span></div></li>
+          <li><div><strong>En el idioma de tus visitantes.</strong> <span>Versiones en varios idiomas para quien viene de fuera.</span></div></li>
+          <li><div><strong>Peticiones directas a tu correo.</strong> <span>Formularios de contacto o presupuesto con protección contra spam.</span></div></li>
+          <li><div><strong>Que te encuentren.</strong> <span>Posicionamiento en Google y ficha de Google Maps cuidada.</span></div></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="servicio aparece" aria-labelledby="srv-apps">
+      <div class="servicio__lado">
+        <span class="servicio__num">02 · APLICACIONES</span>
+        <div class="servicio__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 5h3"/><rect x="9" y="8.5" width="6" height="4" rx="1"/><path d="M9 15.5h6"/></svg></div>
+      </div>
+      <div>
+        <h3 id="srv-apps">Aplicaciones a la medida de tu día a día</h3>
+        <p class="entradilla">Desde una herramienta sencilla que vive en el móvil hasta una plataforma completa para gestionar reservas, clientes y equipo.</p>
+        <div class="sub">
+          <div class="sub__caja">
+            <span class="etiqueta">Apps simples · sin login</span>
+            <h4>Ligeras, privadas y sin cuotas</h4>
+            <p class="sub__nota">Con almacenamiento local en el dispositivo.</p>
+            <ul class="lista">
+              <li><div><strong>Más privacidad, cero servidor.</strong> <span>Los datos se quedan en el móvil u ordenador de quien la usa.</span></div></li>
+              <li><div><strong>Funcionan sin conexión.</strong> <span>Para rutas, museos o zonas sin cobertura.</span></div></li>
+              <li><div><strong>Se instalan como una app.</strong> <span>Desde el navegador, sin pasar por las tiendas.</span></div></li>
+              <li><div><strong>Útiles desde el primer día.</strong> <span>Calculadoras, presupuestadores, checklists y guías internas.</span></div></li>
+              <li><div><strong>Experiencias que se recuerdan.</strong> <span>Juegos interactivos, como una gymkana por tu destino o tu museo.</span></div></li>
+            </ul>
+          </div>
+          <div class="sub__caja sub__caja--nube">
+            <span class="etiqueta">Apps completas · multiusuario</span>
+            <h4>Tu negocio, en un solo panel</h4>
+            <p class="sub__nota">Con login, nube y agentes de IA.</p>
+            <ul class="lista">
+              <li><div><strong>Cada uno ve lo suyo.</strong> <span>Roles y permisos para administración, equipo y clientes.</span></div></li>
+              <li><div><strong>Todo a la vista.</strong> <span>Panel con reservas, clientes y estadísticas.</span></div></li>
+              <li><div><strong>Cobra sin perseguir a nadie.</strong> <span>Reservas y pagos online.</span></div></li>
+              <li><div><strong>Tus herramientas, conectadas.</strong> <span>Calendarios, email, facturación y programas de gestión.</span></div></li>
+              <li><div><strong>Ayuda que no descansa.</strong> <span>Agentes de IA que atienden, responden reseñas o traducen textos.</span></div></li>
+              <li><div><strong>Nada se olvida.</strong> <span>Avisos y notificaciones automáticas.</span></div></li>
+              <li><div><strong>Datos protegidos.</strong> <span>Privacidad y RGPD desde el diseño.</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="servicio aparece" aria-labelledby="srv-auto">
+      <div class="servicio__lado">
+        <span class="servicio__num">03 · AUTOMATIZACIÓN</span>
+        <div class="servicio__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3v5h5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 21v-5h-5"/></svg></div>
+      </div>
+      <div>
+        <h3 id="srv-auto">Automatización de procesos</h3>
+        <p class="entradilla">Vemos cómo trabajáis, encontramos dónde se escapa el tiempo y hacemos que las tareas repetitivas se hagan solas.</p>
+        <ul class="lista lista--dos">
+          <li><div><strong>Primero, escuchar.</strong> <span>Analizamos vuestras tareas diarias: quién hace qué y dónde se pierde tiempo.</span></div></li>
+          <li><div><strong>Lo que frena, a la vista.</strong> <span>Tareas repetitivas, errores frecuentes y cuellos de botella.</span></div></li>
+          <li><div><strong>Prioridades claras.</strong> <span>Mejoras ordenadas por el tiempo que ahorran y lo que cuesta aplicarlas.</span></div></li>
+          <li><div><strong>Lo rutinario, en piloto automático.</strong> <span>Confirmaciones, avisos, facturas, reseñas e informes.</span></div></li>
+          <li><div><strong>Adiós a copiar y pegar.</strong> <span>Conectamos las herramientas que ya usáis.</span></div></li>
+          <li><div><strong>Resultados que se ven.</strong> <span>Medimos el antes y el después en tiempo y dinero.</span></div></li>
+          <li><div><strong>Equipo preparado.</strong> <span>Formación para que todos se sientan cómodos con los nuevos procesos.</span></div></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="servicio aparece" aria-labelledby="srv-formacion">
+      <div class="servicio__lado">
+        <span class="servicio__num">04 · FORMACIÓN</span>
+        <div class="servicio__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6.5c3-1.5 6.5-1.5 10 1v13c-3.5-2.5-7-2.5-10-1z"/><path d="M22 6.5c-3-1.5-6.5-1.5-10 1v13c3.5-2.5 7-2.5 10-1z"/></svg></div>
+      </div>
+      <div>
+        <h3 id="srv-formacion">Formación, presencial o en vídeo</h3>
+        <p class="entradilla">Con tutor en tu negocio o con vídeos para ver cuando mejor te venga. A tu ritmo y con ejemplos de tu propio día a día.</p>
+        <ul class="lista lista--dos">
+          <li><div><strong>IA que se nota en el trabajo.</strong> <span>Inteligencia artificial aplicada al día a día de tu negocio.</span></div></li>
+          <li><div><strong>Autonomía total.</strong> <span>Aprende a gestionar tu propia web o app sin depender de nadie.</span></div></li>
+          <li><div><strong>No te dejamos solo.</strong> <span>Sesiones de acompañamiento después de la entrega.</span></div></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CITA -->
+<section class="cita oscuro" aria-label="Nuestra promesa">
+  <svg class="cita__formas" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="150" fill="none" stroke="#E9A58F" stroke-opacity=".35"/>
+    <circle cx="200" cy="200" r="110" fill="none" stroke="#C9D6DB" stroke-opacity=".18"/>
+    <circle cx="250" cy="150" r="46" fill="#E2856E" fill-opacity=".28"/>
+    <path d="M60 250h280M90 280h220M120 310h160" stroke="#C9D6DB" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <div class="contenedor">
+    <figure>
+      <blockquote><p>No queremos ser un proveedor más en tu lista, sino el equipo al que llamas cuando algo digital te quita el sueño.</p></blockquote>
+      <figcaption>Nuestra promesa</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CÓMO TRABAJAMOS -->
+<section id="como-trabajamos" aria-labelledby="titulo-proceso">
+  <div class="contenedor">
+    <div class="cabeza aparece">
+      <div>
+        <p class="antetitulo">Cómo trabajamos</p>
+        <h2 id="titulo-proceso">Un camino claro, <span class="acento">contigo en cada paso</span>.</h2>
+      </div>
+      <p class="entradilla">Sin sorpresas ni jerga. Sabrás en todo momento en qué punto estamos, qué viene después y qué necesitamos de ti.</p>
+    </div>
+    <ol class="pasos aparece">
+      <li class="paso"><h3>Nos conocemos</h3><p>Una conversación tranquila sobre tu negocio, lo que te preocupa y lo que te gustaría conseguir.</p><small>Llamada o visita</small></li>
+      <li class="paso"><h3>Vemos cómo trabajáis</h3><p>Observamos el día a día para entender dónde se pierde tiempo y dónde hay oportunidades.</p><small>En tu negocio</small></li>
+      <li class="paso"><h3>Te proponemos</h3><p>Una propuesta por escrito, ordenada por prioridades y explicada con palabras sencillas, con calendario y presupuesto.</p><small>Documento claro</small></li>
+      <li class="paso"><h3>Lo construimos contigo</h3><p>Avanzamos por fases y revisas cada paso. Tu opinión cuenta desde el primer boceto.</p><small>Entregas por etapas</small></li>
+      <li class="paso"><h3>Te lo entregamos todo</h3><p>Ponemos en marcha la solución y te formamos para que la manejes con soltura. Lo que creamos es tuyo.</p><small>Puesta en marcha</small></li>
+      <li class="paso"><h3>Seguimos a tu lado</h3><p>Sesiones de acompañamiento tras la entrega para resolver dudas y ajustar lo que haga falta.</p><small>Acompañamiento</small></li>
+    </ol>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section class="franja" id="ventajas" aria-labelledby="titulo-ventajas">
+  <div class="contenedor">
+    <div class="cabeza aparece">
+      <div>
+        <p class="antetitulo">Por qué con nosotros</p>
+        <h2 id="titulo-ventajas">Pensado para tu bolsillo, tus clientes y <span class="acento">tu libertad</span>.</h2>
+      </div>
+      <p class="entradilla">Tecnología que trabaja para ti, no al revés.</p>
+    </div>
+    <div class="ventajas aparece">
+      <article class="ventaja">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M3 3l18 18"/></svg></div>
+        <h3>Sin cuotas de servidor</h3>
+        <p>Las webs y apps simples no necesitan un servidor de pago para guardar datos: inviertes una vez y no arrastras recibos cada mes.</p>
+        <span class="matiz">En webs y aplicaciones simples.</span>
+      </article>
+      <article class="ventaja">
+        <div class="ico calido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M2 9a15 15 0 0 1 20 0"/></svg></div>
+        <h3>Funcionan sin conexión</h3>
+        <p>En una ruta de montaña, en el sótano de un museo o en una cala sin cobertura: la app sigue funcionando.</p>
+        <span class="matiz">Pensadas para el turismo real.</span>
+      </article>
+      <article class="ventaja">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>RGPD desde el diseño</h3>
+        <p>Guardamos solo los datos imprescindibles y en el lugar adecuado desde el primer boceto, no como un parche final.</p>
+        <span class="matiz">Tranquilidad para ti y tus clientes.</span>
+      </article>
+      <article class="ventaja">
+        <div class="ico calido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h10M18 12v3M21 12v2"/></svg></div>
+        <h3>Lo tuyo es tuyo</h3>
+        <p>Te entregamos el control y te enseñamos a manejarlo. Si un día quieres seguir por tu cuenta o con otra persona, puedes hacerlo.</p>
+        <span class="matiz">Independencia, no permanencia.</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section id="preguntas" aria-labelledby="titulo-faq">
+  <div class="contenedor faq__rejilla">
+    <div class="aparece">
+      <p class="antetitulo">Preguntas frecuentes</p>
+      <h2 id="titulo-faq">Lo que suele preguntarse <span class="acento">antes de empezar</span>.</h2>
+    </div>
+    <div class="faq aparece">
+      <details>
+        <summary>¿Necesito saber de tecnología para trabajar con vosotros?</summary>
+        <p>No. Nos encargamos de la parte técnica y te lo explicamos todo con palabras sencillas. Tú pones el conocimiento de tu negocio; nosotros, el resto.</p>
+      </details>
+      <details>
+        <summary>¿Qué significa «sin cuotas de servidor»?</summary>
+        <p>Las webs y las aplicaciones simples no guardan datos en la nube, así que no necesitan un servidor de pago. Solo mantendrás los gastos básicos de cualquier web, como el dominio. Las aplicaciones complejas, con usuarios y datos compartidos, sí requieren alojamiento en la nube, y te lo explicamos desde el principio.</p>
+      </details>
+      <details>
+        <summary>¿Podré actualizar yo mismo la web o la app?</summary>
+        <p>Sí. La formación forma parte de la entrega: aprenderás a cambiar textos, fotos, precios o disponibilidad sin depender de nadie. Y si prefieres delegarlo, también podemos ocuparnos.</p>
+      </details>
+      <details>
+        <summary>Ya tengo web y varias herramientas. ¿Hay que empezar de cero?</summary>
+        <p>No necesariamente. Analizamos lo que ya usas y, siempre que tenga sentido, lo aprovechamos y lo conectamos para que trabaje mejor.</p>
+      </details>
+      <details>
+        <summary>¿La IA hablará con mis clientes sin control?</summary>
+        <p>No. Definimos contigo qué puede hacer cada agente, con qué tono y cuándo debe pasarte la conversación. Las respuestas delicadas las revisas tú antes de enviarlas.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta y cuánto tarda un proyecto?</summary>
+        <p>Depende del alcance. Tras la primera conversación te enviamos una propuesta cerrada, con calendario por fases y las mejoras ordenadas por lo que aportan y lo que cuestan.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" aria-labelledby="titulo-contacto">
+  <div class="contenedor">
+    <div class="contacto aparece">
+      <div>
+        <p class="antetitulo">Hablemos</p>
+        <h2 id="titulo-contacto">Cuéntanos cómo es tu negocio. <span class="acento">Lo adaptamos a ti.</span></h2>
+        <p class="entradilla">Escríbenos con tus propias palabras, sin necesidad de saber qué servicio necesitas. Te respondemos personalmente para concertar una primera conversación.</p>
+        <ul class="datos">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:[email]">[email]</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:[teléfono]">[teléfono]</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Respondemos en 1–2 días laborables</span></li>
+        </ul>
+      </div>
+
+      <!-- Formulario: el action es un marcador; falta conectar el envío por email. -->
+      <form class="formulario" action="[URL-envio-formulario]" method="post" id="form-contacto" novalidate>
+        <div class="campos-dos">
+          <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required></div>
+          <div class="campo"><label for="negocio">Negocio <span class="opcional">(opcional)</span></label><input id="negocio" name="negocio" type="text" autocomplete="organization"></div>
+        </div>
+        <div class="campos-dos">
+          <div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="campo"><label for="tipo">Tipo de negocio</label>
+            <select id="tipo" name="tipo">
+              <option value="">Elige una opción</option>
+              <option>Hotel</option>
+              <option>Casa rural o apartamento turístico</option>
+              <option>Agencia de viajes</option>
+              <option>Guía o empresa de actividades</option>
+              <option>Museo o destino</option>
+              <option>Otro</option>
+            </select>
+          </div>
+        </div>
+        <fieldset class="campo">
+          <legend>¿Qué te interesa? <span class="opcional">(puedes marcar varias)</span></legend>
+          <div class="casillas">
+            <label class="casilla"><input type="checkbox" name="interes" value="web"> Página web</label>
+            <label class="casilla"><input type="checkbox" name="interes" value="app"> Aplicación</label>
+            <label class="casilla"><input type="checkbox" name="interes" value="automatizacion"> Automatización</label>
+            <label class="casilla"><input type="checkbox" name="interes" value="formacion"> Formación</label>
+          </div>
+        </fieldset>
+        <div class="campo"><label for="mensaje">Cuéntanos un poco</label><textarea id="mensaje" name="mensaje" placeholder="Qué te gustaría mejorar, qué te quita tiempo…" required></textarea></div>
+        <div class="trampa" aria-hidden="true"><label for="web-url">No rellenes este campo</label><input id="web-url" name="web-url" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="casilla legal"><input type="checkbox" name="privacidad" required><span>He leído y acepto la <a href="/privacidad/">política de privacidad</a>. Usaremos tus datos solo para responder a tu mensaje.</span></label>
+        <button class="boton boton--principal" type="submit">Enviar mensaje
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <p class="estado" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__rejilla">
+      <div>
+        <a class="marca" href="#inicio" aria-label="Turismo Digital, volver al inicio">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0F4C5C"/><circle cx="20" cy="12" r="4" fill="#E2856E"/><path d="M6 21h20M9 25h14" stroke="#FBF7F1" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Turismo <em>Digital</em></span>
+        </a>
+        <p class="pie__lema">Tu equipo digital en el sector turístico. Cercano, claro y a tu lado.</p>
+      </div>
+      <nav aria-labelledby="pie-servicios">
+        <h2 id="pie-servicios">Servicios</h2>
+        <ul>
+          <li><a href="#srv-web">Páginas web</a></li>
+          <li><a href="#srv-apps">Aplicaciones</a></li>
+          <li><a href="#srv-auto">Automatización</a></li>
+          <li><a href="#srv-formacion">Formación</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="pie-explora">
+        <h2 id="pie-explora">Explora</h2>
+        <ul>
+          <li><a href="#para-quien">Para quién</a></li>
+          <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:[email]">[email]</a></li>
+          <li><a href="tel:[teléfono]">[teléfono]</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <span>© <span id="anio">2026</span> Turismo Digital · [Nombre o razón social]</span>
+      <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  /* Aparición suave al hacer scroll */
+  var items = document.querySelectorAll(".aparece");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) {
+    items.forEach(function(el){ el.classList.add("visible"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("visible"); io.unobserve(en.target); }
+      });
+    }, {threshold:.1, rootMargin:"0px 0px -40px 0px"});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Formulario (maqueta sin backend: validación local) */
+  var form = document.getElementById("form-contacto");
+  var estado = form.querySelector(".estado");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if (form.querySelector("#web-url").value) return; // trampa anti-spam
+    if (!form.checkValidity()){
+      estado.style.color = "var(--coral-texto)";
+      estado.textContent = "Revisa los campos obligatorios: nombre, email válido, mensaje y privacidad.";
+      var primero = form.querySelector(":invalid"); if (primero) primero.focus();
+      return;
+    }
+    estado.style.color = "";
+    estado.textContent = "Gracias. Esto es una maqueta: el envío se conectará más adelante.";
+    form.reset();
+  });
+
+  document.getElementById("anio").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
