@@ -47,26 +47,28 @@
   --navy-100:#E6ECF4;
   --ink:#172233;
   --muted:#4A5668;
-  --line:#D8DEE7;
-  --line-strong:#B9C3D0;
+  --line:#DEDBD4;
+  --line-strong:#C3BDB2;
   --bg:#FFFFFF;
-  --bg-alt:#F4F6F9;
+  --bg-alt:#F7F3EC;      /* arena muy suave: toque cálido */
+  --sand:#F1E6D6;
+  --warm-ink:#9A5434;    /* terracota para detalles de texto (AA) */
   --accent:#2A9D8F;      /* verde agua: líneas y marcas */
   --accent-ink:#1C6F65;  /* verde agua para texto sobre claro (AA) */
   --accent-soft:#E3F2EF;
   --accent-on-dark:#6FCDBF;
-  --radius:4px;
+  --radius:8px;
   --max:1160px;
   --font:"Segoe UI","Frutiger","Myriad Pro",system-ui,-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--font);font-size:1rem;line-height:1.6;color:var(--ink);background:var(--bg);font-feature-settings:"tnum" 1,"lnum" 1}
+body{margin:0;font-family:var(--font);font-size:1.03rem;line-height:1.65;color:var(--ink);background:var(--bg);font-feature-settings:"tnum" 1,"lnum" 1}
 img,svg{display:block}
 a{color:var(--navy-700);text-underline-offset:3px}
 a:hover{color:var(--navy-900)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-h1,h2,h3,h4{color:var(--navy-900);line-height:1.2;margin:0;font-weight:600;letter-spacing:-.01em}
+h1,h2,h3,h4{color:var(--navy-900);line-height:1.24;margin:0;font-weight:600;letter-spacing:-.01em}
 p{margin:0}
 ul{margin:0;padding:0;list-style:none}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -86,7 +88,7 @@ ul{margin:0;padding:0;list-style:none}
 .btn-ghost{border-color:var(--line-strong);color:var(--navy-900);background:#fff}
 .btn-ghost:hover{border-color:var(--navy-900);color:var(--navy-900)}
 .btn-light{background:#fff;color:var(--navy-900)}
-.btn-light:hover{background:var(--accent-soft);color:var(--navy-900)}
+.btn-light:hover{background:var(--sand);color:var(--navy-900)}
 
 /* Cabecera */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.4) blur(6px)}
@@ -115,21 +117,21 @@ section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
 
 /* Hero */
 .hero{padding:3.5rem 0 4rem;background:
-  linear-gradient(var(--bg),rgba(255,255,255,.85)),
+  linear-gradient(180deg,#FBF8F3,rgba(255,255,255,.86)),
   repeating-linear-gradient(90deg,transparent 0 79px,var(--navy-100) 79px 80px);
 }
 @media (min-width:768px){.hero{padding:5.5rem 0 6rem}}
 .hero-grid{display:grid;gap:3rem;align-items:start}
 @media (min-width:980px){.hero-grid{grid-template-columns:7fr 5fr;gap:4rem}}
 .hero h1{font-size:clamp(2rem,3.6vw + 1rem,3.25rem);margin:1.25rem 0 1.25rem;max-width:18ch}
-.hero h1 em{font-style:normal;color:var(--navy-700);box-shadow:inset 0 -.18em 0 var(--accent-soft)}
+.hero h1 em{font-style:normal;color:var(--navy-700);box-shadow:inset 0 -.2em 0 var(--sand)}
 .hero .lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
 .hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 .hero-meta li{display:flex;align-items:center;gap:.45rem}
 .hero-meta .ico{color:var(--accent-ink)}
 
-.doc{background:#fff;border:1px solid var(--line-strong);border-radius:var(--radius);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(11,31,58,.35)}
+.doc{background:#fff;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(60,40,20,.28)}
 .doc-head{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;border-bottom:1px solid var(--line);font-size:.8rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
 .doc-head strong{color:var(--navy-900);font-weight:600;letter-spacing:.02em}
 .doc-body{padding:1.25rem}
@@ -159,7 +161,7 @@ section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
 @media (min-width:768px){.grid-2{grid-template-columns:1fr 1fr}}
 .problem{padding:2rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:1.25rem}
 @media (min-width:768px){.problem{padding:2.25rem 2.25rem 2.25rem 0}.problem:nth-child(even){padding:2.25rem 0 2.25rem 2.25rem;border-left:1px solid var(--line)}}
-.problem .ico-box{width:52px;height:52px;border:1px solid var(--line-strong);border-radius:var(--radius);display:grid;place-items:center;color:var(--navy-700)}
+.problem .ico-box{width:52px;height:52px;border:1px solid var(--line);border-radius:12px;background:var(--bg-alt);display:grid;place-items:center;color:var(--navy-700)}
 .problem h3{font-size:1.15rem;margin-bottom:.5rem}
 .problem p{color:var(--muted)}
 .problem .fix{margin-top:.9rem;font-size:.93rem;color:var(--ink);display:flex;gap:.55rem;align-items:flex-start}
@@ -167,13 +169,13 @@ section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
 .problem .fix b{font-weight:600;color:var(--accent-ink)}
 
 /* Método */
-.phases{display:grid;gap:0;counter-reset:phase;border:1px solid var(--line-strong);border-radius:var(--radius);background:#fff}
+.phases{display:grid;gap:0;counter-reset:phase;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden;background:#fff}
 @media (min-width:1000px){.phases{grid-template-columns:repeat(4,1fr)}}
 .phase{padding:1.75rem 1.5rem 2rem;border-top:1px solid var(--line);position:relative;display:flex;flex-direction:column;gap:1rem}
 .phase:first-child{border-top:0}
 @media (min-width:1000px){.phase{border-top:0;border-left:1px solid var(--line)}.phase:first-child{border-left:0}}
 .phase-top{display:flex;justify-content:space-between;align-items:center}
-.phase-num{font-size:2.25rem;font-weight:300;color:var(--navy-700);line-height:1;letter-spacing:-.02em}
+.phase-num{font-size:2.25rem;font-weight:400;color:var(--navy-700);line-height:1;letter-spacing:-.02em}
 .phase-top .ico{color:var(--accent-ink)}
 .phase::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--accent)}
 .phase:nth-child(1)::before{width:25%}
@@ -203,7 +205,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
 .compare td + td,.compare th + td,.compare thead th + th{border-left:1px solid var(--line)}
 .compare ul li{position:relative;padding-left:1rem;margin:.2rem 0}
 .compare ul li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:1px;background:var(--accent)}
-.tag{display:inline-block;font-size:.78rem;padding:.15rem .5rem;border:1px solid var(--line-strong);border-radius:2px;color:var(--navy-800);margin:.1rem .25rem .1rem 0;white-space:nowrap}
+.tag{display:inline-block;font-size:.78rem;padding:.15rem .55rem;border:1px solid var(--line-strong);border-radius:999px;color:var(--navy-800);margin:.1rem .25rem .1rem 0;white-space:nowrap}
 .tag.yes{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}
 @media (max-width:899px){
   .compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
@@ -217,14 +219,15 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
   .compare td::before{content:attr(data-label);font-weight:600;color:var(--navy-900);font-size:.85rem}
   .compare tr td:last-child{border-bottom:0}
 }
-.services-cta{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border:1px solid var(--line);border-left:3px solid var(--accent);background:#fff;border-radius:var(--radius)}
+.services-cta{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--bg-alt);border-radius:var(--radius)}
 .services-cta p{color:var(--ink)}
 
 /* Sectores */
 .sectors{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 @media (min-width:640px){.sectors{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.sectors{grid-template-columns:repeat(5,1fr)}}
-.sector{background:#fff;padding:1.6rem 1.35rem;display:flex;flex-direction:column;gap:.75rem}
+.sector{background:#fff;padding:1.6rem 1.35rem;display:flex;flex-direction:column;gap:.75rem;transition:background-color .2s}
+.sector:hover{background:var(--bg-alt)}
 .sector .ico{color:var(--navy-700);width:32px;height:32px}
 .sector h3{font-size:1.05rem}
 .sector p{font-size:.9rem;color:var(--muted)}
@@ -237,7 +240,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
 .why-list .ico{color:var(--accent-ink);margin-top:.1rem}
 .why-list h3{font-size:1.05rem;margin-bottom:.3rem}
 .why-list p{color:var(--muted);font-size:.95rem}
-.pledge{border:1px solid var(--line-strong);border-radius:var(--radius);padding:1.75rem;background:var(--bg-alt);margin-top:2rem}
+.pledge{border:1px solid var(--line);border-left:3px solid var(--warm-ink);border-radius:var(--radius);padding:1.75rem;background:var(--bg-alt);margin-top:2rem}
 .pledge h3{font-size:1rem;margin-bottom:.75rem}
 .pledge p{font-size:.95rem;color:var(--muted)}
 
@@ -251,7 +254,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
 .faq details p{padding:0 0 1.35rem;color:var(--muted);max-width:72ch}
 
 /* Contacto */
-.contact{background:var(--navy-900);color:#DCE4EF;border-bottom:0}
+.contact{background:var(--navy-900) radial-gradient(700px 380px at 0% 100%,rgba(241,230,214,.10),transparent 65%);color:#E4E6EA;border-bottom:0}
 .contact-grid{display:grid;gap:3rem}
 @media (min-width:980px){.contact-grid{grid-template-columns:5fr 7fr;gap:4.5rem}}
 .contact h2{color:#fff;font-size:clamp(1.7rem,2.6vw + .8rem,2.4rem);margin:1rem 0}
@@ -262,7 +265,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
 .next-steps li{display:grid;grid-template-columns:2rem 1fr;gap:.75rem;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:.95rem}
 .next-steps .n{color:var(--accent-on-dark);font-weight:600}
 .next-steps b{color:#fff;font-weight:600}
-.form{background:#fff;color:var(--ink);border-radius:var(--radius);padding:1.75rem;display:grid;gap:1.1rem}
+.form{background:#fff;color:var(--ink);border-radius:14px;padding:1.75rem;display:grid;gap:1.1rem}
 @media (min-width:640px){.form{grid-template-columns:1fr 1fr;padding:2.25rem}}
 .form .full{grid-column:1/-1}
 .form h3{font-size:1.15rem}
@@ -363,8 +366,8 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">Consultoría digital para empresas turísticas</span>
-      <h1 id="hero-title">Menos tareas manuales. <em>Más control</em> sobre su negocio.</h1>
-      <p class="lead">Analizamos cómo trabaja su equipo, priorizamos las mejoras por ahorro y coste, y las implantamos con un método por fases: webs, aplicaciones y automatizaciones que se miden antes y después, cumplen el RGPD y quedan bajo su control.</p>
+      <h1 id="hero-title">Menos tareas manuales. <em>Más tiempo</em> para sus clientes.</h1>
+      <p class="lead">Nos sentamos con usted y su equipo para entender cómo trabajan, priorizamos las mejoras por ahorro y coste, y las implantamos con un método por fases: webs, aplicaciones y automatizaciones que se miden antes y después, cumplen el RGPD y quedan bajo su control. Sin tecnicismos y a su lado en cada paso.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#contacto">Solicitar diagnóstico <svg class="ico ico-sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="#metodo">Ver el método</a>
@@ -380,7 +383,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
       <div class="doc-head"><strong>Fase 01 · Diagnóstico</strong><span>Entregables</span></div>
       <div class="doc-body">
         <p class="doc-title" id="doc-title">Qué recibe tras el diagnóstico</p>
-        <p class="doc-sub">Un documento de trabajo para decidir con datos, no con intuiciones.</p>
+        <p class="doc-sub">Un documento de trabajo claro, para decidir juntos con datos y no con intuiciones.</p>
         <ol class="doc-list">
           <li><span class="idx">1.1</span><div><b>Mapa de procesos</b><span>Tareas diarias, responsables y dónde se pierde tiempo.</span></div></li>
           <li><span class="idx">1.2</span><div><b>Inventario de herramientas</b><span>Qué usa hoy, cómo se conecta y qué datos se copian a mano.</span></div></li>
@@ -411,7 +414,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
     <div class="section-head">
       <span class="eyebrow">Qué resolvemos</span>
       <h2 id="problemas-title">Problemas habituales en la gestión de una empresa turística</h2>
-      <p>Si alguno de estos puntos le resulta familiar, hay margen de mejora medible.</p>
+      <p>Si alguno de estos puntos le resulta familiar, no es el único: hay margen de mejora, y se puede medir.</p>
     </div>
     <div class="grid-2">
       <article class="problem">
@@ -456,7 +459,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
     <div class="section-head">
       <span class="eyebrow">Método</span>
       <h2 id="metodo-title">Cuatro fases, cada una con sus entregables</h2>
-      <p>Un proceso ordenado y verificable. No avanzamos a la siguiente fase sin su aprobación, y puede detenerse en cualquier punto con lo ya entregado.</p>
+      <p>Un proceso ordenado y verificable, que recorremos con usted. No avanzamos a la siguiente fase sin su aprobación, y puede detenerse en cualquier punto con lo ya entregado.</p>
     </div>
 
     <ol class="phases">
@@ -585,7 +588,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
     <div class="section-head">
       <span class="eyebrow">Sectores</span>
       <h2 id="sectores-title">Especializados en el sector turístico</h2>
-      <p>Conocemos los procesos de cada tipo de negocio: temporadas, reservas, idiomas y atención al visitante.</p>
+      <p>Conocemos el día a día de cada tipo de negocio: temporadas, reservas, idiomas y atención al visitante.</p>
     </div>
     <ul class="sectors">
       <li class="sector"><svg class="ico" aria-hidden="true"><use href="#i-hotel"/></svg><h3>Hoteles</h3><p>Confirmaciones, avisos previos a la llegada, gestión de reseñas e informes de ocupación.</p></li>
@@ -604,7 +607,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
       <div class="section-head" style="margin-bottom:0">
         <span class="eyebrow">Por qué nosotros</span>
         <h2 id="porque-title">Criterio de consultoría, ejecución técnica propia</h2>
-        <p>El mismo equipo que analiza sus procesos es el que construye y forma. Sin intermediarios ni pérdidas de información entre fases.</p>
+        <p>El mismo equipo que escucha y analiza sus procesos es el que construye y forma. Sin intermediarios y con un trato directo de principio a fin.</p>
       </div>
       <div class="pledge">
         <h3>Nuestro compromiso</h3>
@@ -627,7 +630,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Preguntas frecuentes</span>
-      <h2 id="faq-title">Lo que suele preguntar la dirección</h2>
+      <h2 id="faq-title">Lo que suelen preguntarnos antes de empezar</h2>
     </div>
     <div class="faq">
       <details>
@@ -660,9 +663,9 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
     <div>
       <span class="eyebrow">Solicitar diagnóstico</span>
       <h2 id="contacto-title">Empecemos por entender cómo trabaja hoy</h2>
-      <p class="intro">Cuéntenos brevemente su situación. Le responderemos para concertar una primera conversación y valorar el alcance del diagnóstico.</p>
+      <p class="intro">Cuéntenos con sus palabras cómo trabaja hoy y qué le gustaría mejorar. Le responderemos personalmente para concertar una primera conversación, sin compromiso.</p>
       <ol class="next-steps">
-        <li><span class="n">1</span><span><b>Conversación inicial.</b> Entendemos su negocio y sus prioridades.</span></li>
+        <li><span class="n">1</span><span><b>Conversación inicial.</b> Le escuchamos para entender su negocio y sus prioridades.</span></li>
         <li><span class="n">2</span><span><b>Propuesta de diagnóstico.</b> Alcance, áreas a analizar y plazos.</span></li>
         <li><span class="n">3</span><span><b>Inicio de la fase 01.</b> Solo si usted lo aprueba.</span></li>
       </ol>
@@ -671,7 +674,7 @@ table.compare{width:100%;border-collapse:collapse;font-size:.93rem}
     <!-- action placeholder: sin backend en esta propuesta -->
     <form class="form" action="#" method="post" aria-labelledby="form-title">
       <div class="full">
-        <h3 id="form-title">Formulario de contacto</h3>
+        <h3 id="form-title">Cuéntenos su caso</h3>
         <p class="note">Los campos marcados como opcionales no son obligatorios.</p>
       </div>
       <div class="field">
